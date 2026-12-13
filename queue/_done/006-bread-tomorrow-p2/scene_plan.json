@@ -4,12 +4,12 @@
   "background": "#83d9f3",
   "storyboard_version": 2,
   "requires_story_review": true,
-  "script_sha256": "bb44a9f2449894ee3210ed3ed47e788dbdd83857c41656f391435cea8ef94bb8",
+  "script_sha256": "4cc7bf5ebde82002113b196d6707491c9d9fff4eefcbb1203364abce6f037370",
   "scenes": [
     {
       "start": 0.0,
       "duration": 3.2,
-      "narration": "In this town, the second power core chooses its owner at midnight\u2014and it has chosen Nova.",
+      "narration": "In this town, the second power core chooses its owner at midnight; it has chosen Nova.",
       "narration_words": [
         0,
         16
@@ -2472,7 +2472,7 @@
     {
       "start": 22.4,
       "duration": 3.2,
-      "narration": "The storm stops\u2014but the shadow steps out wearing Nova's face and claims the town's last power.",
+      "narration": "The storm stops; the shadow steps out wearing Nova's face and claims the town's last power.",
       "narration_words": [
         106,
         122
@@ -3890,7 +3890,7 @@
     {
       "start": 35.2,
       "duration": 3.2,
-      "narration": "The town survives without powers\u2014until the fingerprint moves by itself and points back to the core.",
+      "narration": "The town survives without powers; the fingerprint moves by itself and points back to the core.",
       "narration_words": [
         164,
         180
