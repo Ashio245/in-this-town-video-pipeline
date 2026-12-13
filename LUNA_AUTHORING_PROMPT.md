@@ -1,118 +1,101 @@
 # Luna authoring prompt
 
-Use this prompt when asking Luna to author an `In This Town` batch. Luna is responsible only for episode specs; local scripts handle audio, fitting, Blender rendering, QA, packaging, and publishing.
+Use this prompt when asking Luna to author an `In This Town` batch. Luna writes
+episode specs only. Local scripts handle audio, fitting, Blender rendering,
+technical QA, packaging, review, and publishing.
 
 ```text
-Author an In This Town vertical Roblox-style 3D episode.
+Author an In This Town vertical blocky 3D episode from the requested premise.
 
-Story:
+MODE:
+- For an original episode, use the original-story rules below.
+- For a reference adaptation, preserve the requested duration, sequence,
+  character/outfit designs, settings, props, interactions, movements,
+  expressions, framing, cuts, and timing. Do not force the source into the
+  original-story template or add arbitrary motion.
+
+ORIGINAL STORY:
 - Open with “In this town...” and state the strange rule immediately.
-- Show 4 escalating, absurd, visually obvious events.
-- End with a twist that loops naturally toward the opening.
-- Target 42–65 seconds unless the story genuinely needs longer; never exceed 120 seconds.
-- Keep narration punchy: 75–340 words, short spoken sentences.
+- The opening action must be readable with the audio muted.
+- Show four escalating, distinct, visually obvious consequences.
+- End with a twist or loop toward the opening.
+- Target 42–65 seconds when appropriate, never exceed 120 seconds, and write
+  75–340 spoken words in short sentences.
 
-Visual direction:
-- Bright, saturated, blocky 3D town with clear silhouettes and clean lighting.
-- Use procedural blocky characters only; never use baked character GLBs.
-- Keep each recurring character’s role, colors, hair, face, and styling identical across scenes.
-- Keep important action centered above the karaoke-caption zone.
-- Use 8–24 rapid scenes, usually 1.5–3.5 seconds each.
-- Use camera variety: wide establishing, medium reaction, close-up reveal, low-angle consequence, overhead gag, and dramatic zoom.
-- Keep each shot’s camera movement simple and intentional.
-- Reuse a small number of recognizable places instead of inventing a new location every cut.
-- Make each place feel alive with one or two purposeful background activities; keep extras calm during the punchline.
-- Use player-camera framing as the default: wide lens, slightly above head height, showing the subject and enough environment to understand the gag.
-- Reserve close-ups for the key reaction or twist; do not make every shot a face close-up.
-- Revisit landmarks when the story returns to a place so the audience can see what changed.
-- Use a four-beat macro rhythm across the episode: hook, escalation, twist, loop/payoff.
-- Do not build every scene on an empty blue stage with one colored cube. Each arc must
-  have at least three recognizable places or set states, and each place must contain
-  a genre-specific prop the viewer can identify without audio.
-- Give recurring characters a stable performance identity: default temperament, signature gaze, signature gesture, and conflict reaction.
-- Make the gaze target readable: the actor should look toward the prop or character causing the reaction before acting.
-- Make hands and props readable in the frame; the audience should understand the gag even with sound off.
+ACTING AND CAUSAL ACTION:
+- Every narrated physical action has one main action and a readable causal chain:
+  name the actor, the prop or character touched, the starting state, the
+  contact or trigger, and the visible outcome.
+- If the narration says someone takes, pushes, breaks, opens, closes, drops,
+  pulls, or launches something, show who does it, what they touch, and what
+  changes. Do not substitute idle loops, random motion, or a zoom for acting.
+- Direct gaze, posture, weight shift, hands, and facial reaction toward the
+  relevant object or character. Preserve intentional stillness when it is part
+  of the beat.
+- Use only fields supported by this repository. Existing renderer support
+  includes actor `hand_targets`, `motion`, `keyframes`, and `lookAtX`; camera
+  presets/overrides; and story-stage prop tracks on `position`, `rotation`, and
+  `scale`. Confirm a field in `scripts/render_blender.py` before using it.
+- Keep procedural blocky characters consistent within an episode. Do not use
+  baked character GLBs as actors.
 
-Action contract:
-- Every narrated event must produce a visible physical consequence.
-- Each scene must have one main action, not a list of vague movements.
-- Prefer concrete renderer-supported actions: picks up, drops, opens, closes, pushes, pulls, follows, falls, launches, blocks, reveals, expands, shrinks, vanishes, or transforms.
-- Tie the actor motion to the object motion. Do not use generic idle, walk, or point animations when narration describes a specific event.
-- Use `story_stage` nodes and explicit transform tracks for important props.
-- Add `story_evidence` naming the actual scene objects and the expected visible consequence.
-- Keep action timing aligned with `narration_words`; do not invent approximate timing.
-- Every action scene must include at least one `story_stage` node with a transform
-  track (`position`, `rotation`, or `scale`) that visibly changes during the beat.
-  Static labels and actor gestures do not count as the consequence.
-- Prefer one primary body action plus one camera move per shot.
-- Keep each beat thumbnail-readable: clear silhouette, readable face, visible prop, obvious reaction.
-- Give every camera move a reason: follow a subject, reveal a consequence, land a punchline, or expose a changed place.
-- Keep faces, props, and important text inside the safe central area; captions must not cover faces or hands.
+SHOT DESIGN:
+- Use 8–36 contiguous scenes, usually 1.5–3.5 seconds each.
+- Use a readable mix of the existing camera presets such as `wide_town`,
+  `medium_follow`, `closeup_face`, `dramatic_zoom`, `shake`, `lowAngle`,
+  `overhead`, `interior`, and `space`. Give each camera choice a reason.
+- Reuse recognizable places and return to a landmark when its state changes.
+- Keep the action, hands, faces, and props above the karaoke caption zone.
+- Give every shot one clear subject, one main action, a visible consequence,
+  and an end state that leads into the next cut.
 
-For every scene, decide:
-- narration_words: exact start/end word indexes
-- subject and starting position
-- one primary action
-- object interaction
-- visible consequence
-- facial reaction
-- camera and framing
-- lighting and background clarity
-- SFX cue, if useful
-- final state that leads cleanly into the next cut
+EVIDENCE:
+- Add `story_evidence` for every action scene using the existing schema. It must
+  name actual scene object IDs and explain the starting state, trigger/contact,
+  and visible outcome. `shot_intent` prose alone is not evidence.
+- Worked example for documentation only: in the power-core opening in
+  `queue/_done/005-bread-tomorrow-p1`, Nova looks at the core, reaches, makes
+  contact, pulls away, and Rook visibly reacts to his shadow moving. Do not edit
+  that episode because it appears in this example.
 
-Output only these files in the requested queue folder:
-1. script.txt
-2. scene_plan.json
-3. episode.json
+OUTPUT:
+Write only these files in the requested queue folder:
+1. `script.txt`
+2. `scene_plan.json`
+3. `episode.json`
 
-Required storyboard fields:
-- storyboard_version: 2
-- requires_story_review: true
-- contiguous scene start/duration values
-- narration_words covering the complete script
-- story_evidence for every action scene
-- script hash and episode metadata required by WORKFLOW.md
-- `episode_id` must exactly equal the folder name; `part` must match `-p1` or `-p2`.
-- For two-part arcs, Part 1 titles/descriptions must say `Part 1`, Part 2 must say
-  `Part 2`; links must point to the actual adjacent partner and never to itself.
-- Use randomized cast names unless the owner explicitly requests a recurring named
-  character. Never reuse the old owner-named cast by accident.
+The plan must use the existing v2 contract:
+- `storyboard_version: 2`
+- `requires_story_review: true`
+- contiguous `start`/`duration` values whose final end matches `duration`
+- exact `narration_words` covering the complete script
+- the script hash and required episode metadata
+- `story_evidence` tied to actual objects
 
-Do not render, browse, inspect frames, publish, explain choices, or output prose outside the three files.
+For two-part arcs, keep cast, clothing, locations, and consequences continuous.
+Part 1 and Part 2 metadata must point to the actual adjacent partner and use
+the correct Part marker. Use randomized names unless the owner explicitly
+requests a recurring name. Do not advertise a nonexistent next part.
 
-Use the installed `roblox-style-video` skill for acting and anti-drift guidance only. Do not use its alternate renderer, external video-model prompts, or separate episode schema; this project renders with `scripts/render_video.js` and Blender.
+Do not render, browse, inspect frames, publish, or output prose outside the
+three files. Use the repository's Blender schema and `WORKFLOW.md` as the
+source of truth. Do not use an alternate renderer or episode schema.
 ```
 
-## Compact per-scene checklist
+## Per-scene checklist
 
 ```text
-Intent:
 Narration words:
-Subject:
-Starting position:
+Subject/actor:
+Starting state:
+Gaze target:
 Primary action:
-Object interaction:
+Object interaction/contact:
 Visible consequence:
-Face/reaction:
-Camera:
-Lighting:
+Face/posture/reaction:
+Camera and reason:
+Lighting/background:
 SFX:
 End state:
+Evidence object IDs:
 ```
-
-Example action beat:
-
-```text
-Intent: The town charges people for standing still.
-Subject: Ram
-Primary action: Ram stops walking.
-Object interaction: A parking meter prints a receipt.
-Visible consequence: The receipt grows across the sidewalk and wraps around Ram’s legs.
-Face/reaction: shocked
-Camera: medium_follow into dramatic_zoom
-SFX: ding, then boom
-End state: Ram is trapped above the caption zone.
-```
-
-This prompt is deliberately procedural: it converts narration into renderer-supported interactions instead of generic cinematic description.

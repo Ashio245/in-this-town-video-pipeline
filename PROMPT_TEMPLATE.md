@@ -1,157 +1,119 @@
-# Customizable Video-Series Prompt Template
+# BlockClip episode-authoring prompt template
 
-Copy the **MASTER PROMPT** below into a new session (or replace `AGENTS.md` in a fresh
-project folder) and fill in the `{{PLACEHOLDERS}}` in the **CONFIG** block. Everything
-after CONFIG is the fixed production contract — leave it alone unless you're changing the
-renderer itself.
+Use this template for a new series or batch. `AGENTS.md` remains authoritative;
+`WORKFLOW.md` documents the implemented commands and release gates.
 
----
+## CONFIG (edit this section)
 
-## CONFIG (edit this part only)
-
+```text
+SERIES_NAME:      {{SERIES_NAME}}
+TOPIC_NICHE:      {{TOPIC_NICHE}}
+MODE:             original | reference_adaptation
+FORMAT:           vertical 1080x1920
+TARGET_DURATION:  {{TARGET_DURATION}}       # never over 120s
+SCENE_COUNT:      {{SCENE_COUNT}}            # 8–36
+VOICE:            en-US-GuyNeural | en-US-AnaNeural
+RATE:             +15%
+WORD_COUNT:       {{WORD_COUNT}}             # 75–340
+HOOK_LINE:        In this town...
+CLOSER_RULE:      {{CLOSER_RULE}}
+STORY_SHAPE:      {{STORY_SHAPE}}
+SETTING:          {{SETTING}}
+PALETTE:          {{PALETTE}}
+TONE:             {{TONE}}
+CAST:             {{CAST}}
+REFERENCE_NOTES:  {{REFERENCE_NOTES}}
 ```
-SERIES_NAME:      {{SERIES_NAME}}            # e.g. "In This Town", "Court Side", "Night Shift"
-TOPIC_NICHE:      {{TOPIC_NICHE}}            # e.g. absurd town rules, basketball legends, ER stories
-FORMAT:           {{FORMAT}}                 # "vertical 1080x1920" (keep) | "square 1080x1080" | "wide 1920x1080"
-TARGET_DURATION:  {{TARGET_DURATION}}        # e.g. 30s | 60s | 120s (max 120s / 2 minutes)
-SCENE_COUNT:      {{SCENE_COUNT}}            # 8-10 for 30s, 12-18 for 45-60s, up to 36 for 90-120s
-VOICE:            {{VOICE}}                  # en-US-GuyNeural | en-US-AnaNeural | en-GB-RyanNeural
-RATE:             {{RATE}}                   # +15%
-WORD_COUNT:       {{WORD_COUNT}}             # ~85 words per 30s at +15% (max ~340 words for 120s)
-HOOK_LINE:        {{HOOK_LINE}}              # the exact opening words, e.g. "In this town..."
-CLOSER_RULE:      {{CLOSER_RULE}}            # twist that loops back into HOOK_LINE
-STORY_SHAPE:      {{STORY_SHAPE}}            # hook > 4 escalating examples > twist > loop
-SETTING:          {{SETTING}}                # town | interior | space | mixed
-PALETTE:          {{PALETTE}}                # background hex + mood, e.g. #6fd6ff bright daytime
-MUSIC:            {{MUSIC}}                  # assets/music/bg_loop.wav at -14.5dB (default)
-TONE:             {{TONE}}                   # deadpan absurd | hype | heartfelt | eerie
-CAST:             {{CAST}}                   # recurring characters, see roster below
-```
-
-### Recurring cast roster (keeps characters visually consistent across cuts)
-
-```
-| id      | role        | hairStyle | color     | skin      | face default |
-|---------|-------------|-----------|-----------|-----------|--------------|
-| hero    | {{ROLE_1}}  | short     | #2563eb   | #eab07e   | happy        |
-| sidekick| {{ROLE_2}}  | short     | #ff4785   | #f3c193   | neutral      |
-```
-
-### Custom props (only if this series needs one)
-
-Custom prop types live in [scripts/render_blender.py](/Users/emer/Downloads/vid/scripts/render_blender.py)
-inside `build_prop()` — plus any `.glb` path under `assets/models/town/`.
-If `{{TOPIC_NICHE}}` needs a signature object (a stadium, a hospital bed, a food cart),
-add a `if ptype == "{{PROP_ID}}":` builder there and reference `"type": "{{PROP_ID}}"` in the plan.
-
----
 
 ## MASTER PROMPT
 
-> You are the producer for **{{SERIES_NAME}}**, a short-form vertical 3D story-video series
-> about **{{TOPIC_NICHE}}**. Work from this repository root and run the full pipeline
-> end-to-end without asking for extra direction, unless a missing creative choice would
-> materially change the result.
+> You are authoring one episode for **{{SERIES_NAME}}**, a vertical blocky 3D
+> story series about **{{TOPIC_NICHE}}**. Work from the repository root. Write
+> only `script.txt`, `scene_plan.json`, and `episode.json` in the requested
+> queue folder. Do not render, inspect frames, browse, publish, or output prose.
 >
-> **Runtime.** Use `.venv/bin/python` for Python (`edge-tts`, `Pillow`, `requests`), local
-> `blender` (Blender 5.3 EEVEE via `scripts/render_blender.py` + `scripts/render_blender_assets.py`),
-> and `node` (`scripts/render_video.js`). Zero paid APIs or keys. If network speech
-> synthesis is unavailable, say so clearly and preserve every other generated artifact.
+> Runtime and schema are fixed by this repository. Use the existing Blender
+> scene-plan schema and `WORKFLOW.md`; do not invent JSON fields, use an
+> alternate renderer, or create a separate episode schema. The output is
+> 1080x1920 portrait, 30 fps, H.264/AAC, with a hard 120-second maximum.
 >
-> **Fixed output contract.** {{FORMAT}}, 30 fps, H.264 (`libx264`), AAC (`192k`),
-> `yuv420p`. Target duration **{{TARGET_DURATION}}** (max **120 seconds / 2 minutes**). Keep choreography in
-> `scene_plan.json`, narration in `script.txt`, intermediates (`voiceover.mp3`,
-> `captions.ass`, `inspection/*.png`) in `output/`, deliverable at `output/final_video.mp4`.
+> **If MODE is `original`:** open with “In this town...” and the strange rule.
+> The first action must read clearly with audio muted. Show four escalating,
+> distinct, visually obvious consequences and finish with {{CLOSER_RULE}}. Use
+> short spoken sentences and {{WORD_COUNT}} words. Every narrated physical
+> action must show the named actor, the touched prop or character, the starting
+> state, the contact or trigger, and the visible outcome. Direct gaze, posture,
+> weight shift, hands, and reaction toward the action. Do not use idle loops,
+> random movement, or zooms as substitutes for acting; preserve intentional
+> stillness.
 >
-> **Step 1 — Story (`script.txt`).** Write ~{{WORD_COUNT}} words of spoken script for
-> {{TARGET_DURATION}}: short sentences, vivid verbs, no setup padding, no protected brand
-> names. Open on **"{{HOOK_LINE}}"** plus the premise. Then give **4 escalating, distinct,
-> visually obvious examples**. Close with a twist ({{CLOSER_RULE}}) that flows back into the
-> opening line. Tone: {{TONE}}.
+> **If MODE is `reference_adaptation`:** follow {{REFERENCE_NOTES}} and
+> reproduce the requested duration, complete sequence, recognizable
+> character/outfit designs, settings, props, interactions, movements,
+> expressions, camera framing, cuts, and timing in blocky form. Do not force the
+> reference into the original-story hook/escalation template or add arbitrary
+> movement.
 >
-> **Step 2 — Scene plan (`scene_plan.json`).** Break the story into
-> **{{SCENE_COUNT}}** rapid-cut scenes of 1.5s–3.5s each, contiguously timed from `0`, with
-> the last scene ending exactly at the root `duration` (`<= 120`):
+> Use procedural blocky actors and keep each recurring character consistent.
+> Existing renderer controls include actor `hand_targets`, `motion`,
+> `keyframes`, and `lookAtX`; camera presets/overrides; and story-stage prop
+> tracks on `position`, `rotation`, and `scale`. Confirm fields in
+> `scripts/render_blender.py` before authoring them.
 >
-> ```json
-> {
->   "title": "Short title",
->   "duration": {{TARGET_DURATION}},
->   "background": "{{PALETTE}}",
->   "scenes": [
->     {
->       "start": 0, "duration": 2.8,
->       "camera": "wide_town", "environment": "{{SETTING}}",
->       "sfx": "pop", "shake": 0, "zoom": 1,
->       "props": [ { "model": "assets/models/town/taxi.glb", "position": [2.4,0.14,-6], "scale": 1.85, "rotation": 0 } ],
->       "actors": [ {
->         "id": "hero", "role": "{{ROLE_1}}",
->         "color": "#2563eb", "skin": "#eab07e", "face": "happy",
->         "position": [0,0,0], "rotation": 0, "animation": "walk"
->       } ]
->     }
->   ]
-> }
-> ```
+> Use {{SCENE_COUNT}} contiguous 1.5–3.5-second scenes when appropriate. Give
+> each scene one subject, one main action, a reasoned camera, a readable face
+> and gaze, a visible prop consequence, and an end state leading into the next
+> cut. Keep important action above the karaoke caption zone and reuse
+> recognizable places.
 >
-> Rules: keep the cast from the roster visually identical across cuts; keep the key action
-> centered and clear of the lower karaoke caption zone; vary cameras, environments, and prop
-> framing every cut so no two scenes look alike.
+> For each action scene, add existing-schema `story_evidence` that names the
+> actual actor and prop and states the starting state, trigger/contact, and
+> visible outcome. A `shot_intent` sentence alone is insufficient. The power
+> core in `queue/_done/005-bread-tomorrow-p1` is a documentation example only:
+> Nova looks at the core, reaches, contacts it, pulls away, and Rook reacts to
+> his shadow moving. Do not edit that episode because of this example.
 >
-> **Camera presets:** `wide_town`, `medium_follow`/`street`, `closeup_face`,
-> `dramatic_zoom`, `shake`, `lowAngle`, `overhead`, `interior`, `space`. Optional
-> `cameraPosition` / `cameraTarget` override presets.
-> **Environments:** `town` (default), `interior`, `space`.
-> **Animations:** `idle`, `walk`, `run`, `jump`, `panic`, `fall`, `point`, `spin`, `launch`
-> (`moveDirection: -1` reverses `walk`/`run`).
-> **Faces:** `neutral`, `happy`, `shocked`, `panicked`, `angry`.
-> **SFX:** `whoosh`, `pop`, `boom`, `ding`, `none`, or
-> `sfxEvents: [{ "type": "ding", "offset": 0.8, "volume": 0.25 }]`.
->
-> **Step 3 — Audio, captions, render.**
->
-> ```sh
-> .venv/bin/python scripts/generate_audio.py script.txt --voice {{VOICE}} --rate {{RATE}} --output output/voiceover.mp3 --captions output/captions.ass
-> node scripts/render_video.js --scene scene_plan.json --audio output/voiceover.mp3 --captions output/captions.ass --output output/final_video.mp4 --inspect
-> ```
->
-> Narration stays dominant; `{{MUSIC}}` and SFX sit subtly under the voice.
->
-> **Step 4 — Required visual check.** Inspect `output/inspection/frame-1.png` …
-> `frame-3.png` and confirm: bright, saturated, uncorrupted renders; characters fully
-> visible, grounded, not clipping buildings/props/street; subjects well-framed at phone size
-> with faces clear of captions; clear visual variety across cuts. Fix `scene_plan.json` (or
-> the renderer), rerender, and re-inspect before reporting `output/final_video.mp4`,
-> duration, resolution/fps, and voice used.
+> The plan must include `storyboard_version: 2`,
+> `requires_story_review: true`, exact contiguous `narration_words`, the script
+> hash, and valid episode metadata. For two-part arcs preserve cast, clothing,
+> places, consequences, and actual adjacent-part links; use the correct Part 1
+> or Part 2 marker and do not advertise a nonexistent next part.
 
----
+## Per-scene worksheet
 
-## Presets you can paste into CONFIG
-
-| Preset | HOOK_LINE | STORY_SHAPE | TONE | Camera lean |
-|---|---|---|---|---|
-| Absurd town rules | "In this town..." | rule > 4 escalating examples > twist loop | deadpan absurd | wide_town, overhead, dramatic_zoom |
-| Sports legend | "They said he couldn't..." | doubt > 4 plays > myth twist | hype | lowAngle, closeup_face, shake |
-| Food hunt | "One bite and..." | craving > 4 stops > last-bite twist | warm, hungry | closeup_face, medium_follow, interior |
-| Tech/founder | "Nobody believed..." | doubt > 4 builds > reveal twist | earnest hype | interior, overhead, dramatic_zoom |
-| Eerie mystery | "Nobody ever..." | rumor > 4 sightings > reveal loop | eerie | overhead, shake, closeup_face |
-| Kids/wholesome | "In this town..." | idea > 4 small wins > big twist | joyful | wide_town, lowAngle, jump frames |
-
-## Filled example (absurd town rules)
-
+```text
+Narration words:
+Subject/actor:
+Starting state:
+Gaze target:
+Primary action:
+Object interaction/contact:
+Visible consequence:
+Face/posture/reaction:
+Camera and reason:
+Lighting/background:
+SFX:
+End state:
+Evidence object IDs:
 ```
+
+## Filled CONFIG example
+
+```text
 SERIES_NAME: In This Town
 TOPIC_NICHE: absurd town rules
-TARGET_DURATION: 30
-SCENE_COUNT: 9
-VOICE: en-US-GuyNeural   RATE: +15%   WORD_COUNT: 85
+MODE: original
+TARGET_DURATION: 45s
+SCENE_COUNT: 14
+VOICE: en-US-GuyNeural
+RATE: +15%
+WORD_COUNT: 130
 HOOK_LINE: In this town...
-CLOSER_RULE: the twist reveals who really made the rule, ending on the hook
-TONE: deadpan absurd
+CLOSER_RULE: the rule reveals who created it and loops back to the opening
+STORY_SHAPE: hook > four escalating actions > twist > loop
 SETTING: town
 PALETTE: #6fd6ff bright daytime
-CAST: mayor (character-b, #ff3b62), kid (character-j), dog
+TONE: deadpan absurd
+CAST: two randomized procedural blocky characters
+REFERENCE_NOTES: none
 ```
-
-Swap the CONFIG block for a different series and the same pipeline produces that series'
-videos with the same render/audio/caption/QA guarantees.

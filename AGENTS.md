@@ -1,173 +1,117 @@
-# In This Town video production manual
+# BlockClip agent instructions
 
-This repository is a self-contained local production pipeline for vertical, blocky 3D
-"In This Town" story videos. Whenever the user supplies an "In This Town" premise,
-rough idea, or finished script, automatically execute the full workflow end-to-end
-without waiting for extra direction unless a missing creative choice would materially
-change the result.
+This file is the short, authoritative entry point for work in this repository.
+Follow it first. Use the other documents for their stated purpose; they must not
+contradict this file.
 
-## Runtime and fixed format
+## Scope and document boundaries
 
-- Work from this repository root.
-- Use the search browser for web searches and browser-based tasks whenever available.
-- All credentials and secrets are stored in the vault; retrieve them only through approved vault mechanisms, and never hardcode or commit them.
-- Use `.venv/bin/python` for Python (`edge-tts`, `Pillow`, `requests`), local `blender` (Blender 5.3 EEVEE via `scripts/render_blender.py` + `scripts/render_blender_assets.py`), and `node` (`scripts/render_video.js`, `scripts/snapshot.js`). Only Blender is used for rendering.
-- Final deliverable format: `1080x1920` portrait, `30 fps`, H.264 video (`libx264`), AAC audio (`192k`), `yuv420p`.
-- Target story duration: up to `120 seconds` (**max 2 minutes**; typical range `25–120 seconds`).
-- Keep scene choreography in `scene_plan.json`, narration text in `script.txt`, intermediate files (`voiceover.mp3`, `captions.ass`, `inspection/*.png`) in `output/`, and the final deliverable at `output/final_video.mp4`.
-- Zero paid APIs or API keys. `edge-tts` is key-free and uses Microsoft's public speech service; if network speech synthesis is unavailable, report that clearly and preserve all other generated artifacts.
+- `AGENTS.md`: current agent rules and non-negotiable quality gates.
+- `PROJECT_CONTEXT.md`: current decisions, owner feedback, and clearly labelled
+  historical context. It is not a live queue, scheduler, or publishing report.
+- `WORKFLOW.md`: the implemented local pipeline, commands, gates, and limits.
+- `LUNA_AUTHORING_PROMPT.md`: episode-spec authoring instructions for Luna.
+- `PROMPT_TEMPLATE.md`: reusable prompt template for other series; keep its
+  BlockClip contract aligned with this repository.
+- `context/UGC_TIKTOK_SHOP_PROJECT_PROMPT.md`: a separate TikTok Shop project.
+  Never apply its rules, queue, publishing assumptions, or credentials to
+  BlockClip.
 
-If dependencies or local assets ever need bootstrapping on macOS:
+When a document conflicts with the code, describe the mismatch and make a
+separate code task. Do not silently invent fields, renderer behavior, queue
+status, or publication status.
 
-```sh
-brew install --cask blender && brew install ffmpeg-full && python3 -m venv .venv && .venv/bin/python -m pip install edge-tts pillow requests && .venv/bin/python scripts/setup_assets.py
-```
+## Runtime and output contract
 
-The renderer uses **Blender EEVEE only** (`scripts/render_blender.py`, with BlenderMCP addon installed in Blender 5.3 and workspace plugin at `.agents/plugins/blender-mcp/`) and prefers Homebrew's
-`/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg` for `libass` karaoke subtitle burn-in.
+- Work from the repository root. Internet access is allowed when research or
+  online speech synthesis requires it.
+- Use `.venv/bin/python`, Node, and the repository's local Blender EEVEE
+  renderer. Blender is the rendering engine; FFmpeg is used by the existing
+  video/audio pipeline.
+- Preserve the existing export: 1080x1920 portrait, 30 fps, H.264 video,
+  AAC 192k audio, and `yuv420p`. Maximum duration is 120 seconds.
+- Keep narration in `script.txt`, choreography in `scene_plan.json`, and the
+  generated media/package files in the episode output directory.
+- Edge TTS is acceptable and key-free, but it is an online Microsoft speech
+  service. Do not add an offline fallback or require a paid speech service.
+- Secrets stay in the local secret mechanism or ignored `.env`; never print,
+  hardcode, commit, or place credentials in prompts or public artifacts.
 
-## Local asset library
+## Choose the correct story mode
 
-- **3D Town & Vehicle Models (`assets/models/town/*.glb`)**: Kenney CC0 City Kit (Commercial & Roads) and Car Kit models (`building-a.glb`..`building-n.glb`, `building-skyscraper-a.glb`..`e.glb`, `road-crossroad.glb`, `road-crossing.glb`, `light-curved.glb`, `traffic-light.glb`, `sedan.glb`, `taxi.glb`, `police.glb`, `ambulance.glb`, `delivery.glb`, `box.glb`, `construction-cone.glb`, etc.), backed by automatic procedural Blender buildings, roads, crosswalks, trees, interiors, space, and custom props.
-- **3D Blocky Characters**: Procedural articulated blocky characters built in `scripts/render_blender.py` with customizable `color`, `pants`, `skin`, `hair`, `hairStyle`, `capColor`, `glasses`, `headphones`, `robloxHead`, and role hats (`mayor`, `chef`/`waiter`, `mail`/`police`, `tourist`/`kid`, `dog`).
-- **Face Expression Decals (`assets/faces/*.png`)**: Transparent 512x512 decals: `neutral`, `happy`, `shocked`, `panicked`, and `angry`.
-- **SFX & Background Loop**:
-  - `assets/sfx/whoosh.wav` (fast scene cuts)
-  - `assets/sfx/pop.wav` (spawns/openings)
-  - `assets/sfx/boom.wav` (plot twists/punchlines)
-  - `assets/sfx/ding.wav` (ideas/payoffs)
-  - `assets/music/bg_loop.wav` (Default background music for all videos: **"Numbers" by TEMPOREX (Instrumental)**, pre-calibrated at `-14.5dB` from `assets/music/temporex_numbers_instrumental.mp3` so it sits warmly under narration without competing with speech)
+### Original episode
 
-## Automatic production workflow
+Write a short, punchy spoken story beginning with “In this town...” and a
+specific rule. Escalate through distinct, visible consequences and finish with
+a twist or loop. The first action must be readable with audio muted.
 
-Whenever given an "In This Town" idea or script, execute these 4 steps in order:
+For every narrated physical action, show:
 
-### 1. Story pass (`script.txt`)
+1. the actor who acts;
+2. the prop or character they touch;
+3. the contact or trigger; and
+4. the visible consequence.
 
-Write a fast, punchy spoken script (roughly 75–340 words, yielding up to **120 seconds max / 2 minutes** at `+15%` rate; ~85 words ≈ 30 seconds):
+Direct gaze, posture, weight shift, hands, and facial reaction toward the
+relevant object or character. Use the renderer-supported `hand_targets`, actor
+`motion`/`keyframes`, `lookAtX`, prop transform tracks, and camera controls when
+they make the action clearer. Do not replace acting with an idle loop, random
+motion, or a zoom. Preserve intentional stillness when the beat calls for it.
 
-1. **Hook**: Open immediately with **"In this town..."** and the strange rule.
-2. **Escalation**: Show **4 escalating, distinct, visually obvious absurd examples**.
-3. **Twist / Seamless Loop**: Finish with a twist that reframes the rule and flows naturally back into (or ends one beat before) the opening line `"In this town..."`.
+Keep blocky procedural characters visually consistent within an episode. Use
+the existing actor schema and supported camera/environment values; do not add
+new JSON fields just to describe an idea.
 
-Write for speech: short sentences, vivid verbs, zero setup padding, and no protected brand names.
+### Reference adaptation
 
-### 2. Scene planning (`scene_plan.json`)
+When adapting a supplied video, preserve the requested duration, sequence,
+character/outfit designs, settings, props, interactions, movements,
+expressions, camera framing, cuts, and timing in blocky form. Match the source
+action rather than forcing the clip into the original-episode hook/escalation
+template. Do not add arbitrary dancing, fighting, swaying, or other motion.
 
-Break the story into **8–36 rapid-cut scenes** (`1.5s–3.5s` each, scaled to the narration length up to **120 seconds max**) with contiguous `start` times whose final scene end matches root `duration` (`<= 120`):
+## Storyboard and evidence rules
 
-```json
-{
-  "title": "Short title",
-  "duration": 30,
-  "background": "#6fd6ff",
-  "scenes": [
-    {
-      "start": 0,
-      "duration": 2.8,
-      "camera": "wide_town",
-      "environment": "town",
-      "sfx": "pop",
-      "shake": 0,
-      "zoom": 1,
-      "props": [
-        { "model": "assets/models/town/taxi.glb", "position": [2.4, 0.14, -6], "scale": 1.85, "rotation": 0 }
-      ],
-      "actors": [
-        {
-          "id": "mayor",
-          "role": "mayor",
-          "color": "#ff3b62",
-          "pants": "#1e293b",
-          "skin": "#f3bd83",
-          "hair": "#1c1917",
-          "hairStyle": "short",
-          "face": "panicked",
-          "position": [0, 0, 0],
-          "rotation": 0,
-          "animation": "panic"
-        }
-      ]
-    }
-  ]
-}
-```
+Use the existing v2 contract when authoring queued episodes:
+`storyboard_version: 2`, `requires_story_review: true`, exact contiguous
+`narration_words`, the script hash, episode metadata, and `story_evidence`.
 
-- **Camera presets**: `wide_town` (`wideTown`), `medium_follow` (`street`), `closeup_face` (`closeUp`), `dramatic_zoom` (`dramaticZoom`), `shake`, `lowAngle`, `overhead`, `interior`, `space`. Optional `cameraPosition` and `cameraTarget` override presets.
-- **Environments**: `town` (default), `interior`, `space`.
-- **Animations**: `idle`, `walk`, `run`, `jump`, `panic`, `fall`, `point`, `spin`, `launch` (`moveDirection: -1` reverses `walk`/`run` travel).
-- **Faces**: `neutral`, `happy`, `shocked`, `panicked`, `angry`.
-- **SFX**: `whoosh`, `pop`, `boom`, `ding`, `none`, or `sfxEvents: [{ "type": "ding", "offset": 0.8, "volume": 0.25 }]`.
-- Keep recurring characters visually consistent across cuts, and keep key action centered and clear of the lower karaoke caption zone.
-- **Always use procedural blocky characters** (omit `"model"` on actors and style them via `color`, `pants`, `skin`, `hair`, `hairStyle`, `capColor`, `glasses`, `headphones`, `robloxHead`, etc., as in `scripts/build_elm_signal_story.py`). Never pass `assets/models/characters/character-*.glb` in `scene_plan.json`—Kenney GLBs have pre-baked costumes/makeup (geisha, zombie, etc.) that clash with skin/face patches.
-- All owner-named cast members (`Ram`, `Rhyu`, `Mjay`, `Kurt`, `Emer`, `RK`) are **male**—always use `he/him/his` pronouns and male styling/roles for them. If a story includes female or other additional characters, generate randomized names for them.
+Evidence must name the actual actor and prop, state the starting state, contact
+or trigger, and visible outcome. A descriptive `shot_intent` alone is not
+evidence. For example, the power-core opening in
+`queue/_done/005-bread-tomorrow-p1` is a documentation example only: Nova looks
+at the core, reaches, makes contact, pulls away, and Rook visibly reacts to his
+shadow moving. Do not edit that episode merely because it appears here.
 
-### 3. Audio, karaoke captions, video render, and organic reach package
+Use only renderer-supported geometry and transforms. The structural checker
+accepts prop `tracks` on `position`, `rotation`, or `scale`; actor contact is
+implemented through `hand_targets` using the forms supported in
+`scripts/render_blender.py`. Confirm any proposed field in the code before
+putting it in a plan.
 
-Generate the voiceover, top 2.6s `--hook` scroll-stopper banner, and platform-safe `.ass` karaoke subtitles, render `output/final_video.mp4`, then build the platform-specific metadata and cover images:
+## Production, review, and release
 
-```sh
-.venv/bin/python scripts/generate_audio.py script.txt --voice en-US-GuyNeural --rate +15% --hook "YOUR SHORT HOOK" --output output/voiceover.mp3 --captions output/captions.ass
-node scripts/render_video.js --scene scene_plan.json --audio output/voiceover.mp3 --captions output/captions.ass --output output/final_video.mp4 --inspect
-.venv/bin/python scripts/build_publish_package.py --script script.txt --scene scene_plan.json --video output/final_video.mp4 --out-dir output
-```
+- In token-lean mode, AI authors only the three episode files in the queue and
+  stops. Local scripts handle audio, fitting, Blender rendering, technical QA,
+  packaging, and API publishing.
+- Run structural validation before production. Technical QA checks media health;
+  it does not approve acting, continuity, or story/action correspondence.
+- `scripts/prepare_story_review.py` currently extracts stills at 5%, 50%, and
+  90% of each shot. Those samples can miss the actual contact moment. The
+  reviewer must inspect the final MP4 at before/contact/consequence moments for
+  key interactions and use a short playback segment when stills are
+  insufficient. This is a review procedure, not a claim about the extractor.
+- Approve only after the final video, source plan, and script hashes match and
+  every scene/action passes review. Keep hash-bound approval and the release
+  gate. A rejected unpublished output must be repaired, rerendered, and
+  re-reviewed in the same run; keep it blocked while repairing.
+- Never overwrite, rerender over, or repost a published or partially uploaded
+  episode. Published material needs a separate replacement workflow and
+  explicit authorization.
+- Preserve the existing YouTube and Facebook API integrations and their release
+  checks. Do not change platforms, schedules, credentials, or publishing
+  settings as part of documentation or episode authoring.
 
-(`en-US-AnaNeural` is also supported. Target `42–65s` for maximum organic completion & loop rate when possible; keep narration dominant so `bg_loop.wav` and SFX stay subtle under the voice.)
-
-### 4. Required visual quality check
-
-Before declaring completion, visually inspect the extracted PNG frames in `output/inspection/` (`frame-1.png`, `frame-2.png`, `frame-3.png`) and confirm:
-
-- Lighting is bright, saturated, and free of blank/corrupted renders;
-- Characters are fully visible, grounded cleanly, and not clipping into buildings, props, or the street;
-- Active subjects are well-framed at phone size and faces are not covered by captions;
-- Cuts show clear visual variety across scenes.
-
-If any issue appears, adjust `scene_plan.json` (or the renderer), rerender, and re-inspect before reporting `output/final_video.mp4`, duration, resolution/fps, and voice used.
-
-## Token-lean mode (preferred for batch / scheduled production)
-
-Story-quality requirement after the rejected shadow episode: each narrated event
-must have an actual renderer-supported interaction and visible consequence. Never
-cycle generic animations or assume `shot_intent` prose creates animation. Preserve
-cast and Part 1/Part 2 continuity. New weekly plans must use the version-2 narration
-and review contract documented in WORKFLOW.md (`storyboard_version: 2`, exact
-`narration_words`, script hash, actual object evidence, `requires_story_review: true`).
-The `story_stage` object graph and explicit transform tracks are supported by the
-Blender renderer. Keep audited episodes held until final rendered actions are
-visually reviewed. Automated technical QA cannot approve story correspondence.
-Never run the retired `scripts/correct_weekly_arcs.py` generator.
-
-See `WORKFLOW.md`. In this mode the AI only authors `queue/<NNN-slug>/{script.txt,scene_plan.json,episode.json}`
-following steps 1-2 above, then stops. Steps 3-4 (audio, render, QA, packaging, publishing) are run by
-`scripts/pipeline.py` with no AI and no browser control; step 4's visual check is replaced by the automated
-`qa_report.json` unless a failure is reported. Do not open a browser or view frames unless the user asks.
-For version-2 storyboards, the final-video story review gate above supersedes the
-old automated-only approval rule: authored specs and technical QA alone are not
-publish-ready. The owner's request to correct these 14 episodes authorizes their
-visual quality investigation; the weekly authoring job must leave unreviewed
-episodes held rather than claiming they are ready.
-
-Holds are publishing-only: valid held plans may render and package at 20:00.
-The 22:30 Asia/Manila nightly review is explicitly authorized to inspect final
-video frames, repair unpublished defects, rerender, and approve only after every
-scene passes. It may then remove that episode's hold. It never uploads; the
-00:30/06:00 API publisher checks approval and episode order independently.
-
-Owner correction: WHEN ANY OUTPUT IS REJECTED, FIX IT IMMEDIATELY in the same run.
-This includes scripts, storyboards, videos, captions and publish packages. Do not
-postpone repairs to the next schedule or wait for the owner to ask again. A findings
-report alone is not completion. Repair the affected source/renderer, rerender,
-and inspect again until it passes. Prioritize the next midnight episode and its
-6 AM continuation. Only an actual external blocker may leave repairs unfinished;
-never stop merely because several scenes need work or rendering takes time.
-Keep unapproved material blocked throughout repair; never invent approval.
-
-Owner animation feedback (2026-12-10): Characters must NOT look stiff. Avoid long
-static holds or rigid stock poses. Add fluid, lively body/torso/head/arm/leg
-movements (multi-keyframe `hand_targets`, weight shifts, expressive gestures,
-walks/turns, and shorter ~2–5s cuts) directly matched to the movements and
-actions in the source video or narration, enhancing `scripts/render_blender.py`
-animation curves whenever needed.
-
-**OWNER SOURCE-REPLICATION CORRECTION (2026-12-10):** For reel-to-Roblox conversions, reproduce the entire supplied video's content and sequence, recognizable character/outfit designs, settings, props, interactions, movements, expressions, camera framing/cuts and timing in blocky Roblox form. Fluid animation must be appropriate to the source action; do not add arbitrary dancing, swaying, fighting or generic gesture loops just to make a shot move. Preserve intentional stillness. Map every source shot/action to implemented choreography and verify the rendered action against the source, including hand/prop contact and visible consequences. A topic-level retelling, generic animated illustration or technical QA pass is not proof of full replication. Preserve the full source duration when the owner requests the whole video; the short-story duration defaults do not truncate such adaptations.
+Before reporting completion, run the relevant checks, inspect the actual final
+video when story quality is in scope, and report blockers precisely. Do not
+claim that an old note proves current queue or publishing status.
