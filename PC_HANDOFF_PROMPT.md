@@ -111,6 +111,21 @@ TTS and API verification.
 Read `AGENTS.md` first, then `WORKFLOW.md`, before doing production work.
 Report blockers with exact episode names, files, and commands; do not claim
 that a scheduled job succeeded merely because it was installed.
+
+Before taking any action on the PC, read these handoff and project documents in
+full, in this order:
+
+1. `PC_HANDOFF_PROMPT.md`
+2. `AGENTS.md`
+3. `PROJECT_CONTEXT.md`
+4. `WORKFLOW.md`
+5. `LUNA_AUTHORING_PROMPT.md`
+6. `PROMPT_TEMPLATE.md`
+
+Treat `AGENTS.md` as authoritative. Treat `PROJECT_CONTEXT.md` as decisions and
+owner feedback, not as live queue or publishing status. Confirm current status
+with the scripts after reading the documents. Do not copy secrets into any of
+these files.
 ```
 
 ## Secure transfer checklist
