@@ -1,0 +1,25 @@
+{
+  "hook": "TOMORROW ARRIVED FIRST",
+  "voice": "en-US-GuyNeural",
+  "rate": "+15%",
+  "part": 1,
+  "total_parts": 2,
+  "arc_id": "time",
+  "episode_id": "015-robot-rehearsal-p1",
+  "question": "What will they do next? Part 2 at 6 AM.",
+  "slot": "00:30",
+  "timezone": "Asia/Manila",
+  "ending": "cliffhanger",
+  "previous_episode": null,
+  "next_episode": "016-robot-rehearsal-p2",
+  "platforms": {
+    "youtube": {
+      "title": "The Day That Ran Backward | Part 1",
+      "description": "In this town, the rule is simple: time controls every street, and Tess is the only person who notices. Tess tests the rule with the town's central object, and Bram sees the first impossible consequence.\n\nPart 1 of 2. What will they do next? Part 2 at 6 AM.\n\n#InThisTown #3DAnimation #BlockClip#shorts"
+    },
+    "facebook": {
+      "title": "The Day That Ran Backward | Part 1",
+      "description": "In this town, the rule is simple: time controls every street, and Tess is the only person who notices. Tess tests the rule with the town's central object, and Bram sees the first impossible consequence.\n\nPart 1 of 2. What will they do next? Part 2 at 6 AM.\n\n#InThisTown #3DAnimation #BlockClip#Reels"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "hook": "YOUR POWER HAS A PRICE",
+  "voice": "en-US-GuyNeural",
+  "rate": "+15%",
+  "part": 2,
+  "total_parts": 2,
+  "arc_id": "powers",
+  "episode_id": "006-bread-tomorrow-p2",
+  "question": "Which town rule should they face next?",
+  "slot": "06:00",
+  "timezone": "Asia/Manila",
+  "ending": "payoff_loop",
+  "previous_episode": "005-bread-tomorrow-p1",
+  "next_episode": null,
+  "platforms": {
+    "youtube": {
+      "title": "The Power That Ages the Town | Part 2",
+      "description": "In this town, the second power core chooses its owner at midnight\u2014and it has chosen Nova. Rook cuts the cable, but the core reroutes the charge through every streetlight in town.\n\nPart 2 of 2. Which town rule should they face next?\n\n#InThisTown #3DAnimation #BlockClip#shorts"
+    },
+    "facebook": {
+      "title": "The Power That Ages the Town | Part 2",
+      "description": "In this town, the second power core chooses its owner at midnight\u2014and it has chosen Nova. Rook cuts the cable, but the core reroutes the charge through every streetlight in town.\n\nPart 2 of 2. Which town rule should they face next?\n\n#InThisTown #3DAnimation #BlockClip#Reels"
+    }
+  }
+}

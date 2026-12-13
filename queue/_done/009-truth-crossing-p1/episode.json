@@ -1,0 +1,25 @@
+{
+  "hook": "DON'T BLINK AT THE DOOR",
+  "voice": "en-US-GuyNeural",
+  "rate": "+15%",
+  "part": 1,
+  "total_parts": 2,
+  "arc_id": "horror",
+  "episode_id": "009-truth-crossing-p1",
+  "question": "What will they do next? Part 2 at 6 AM.",
+  "slot": "00:30",
+  "timezone": "Asia/Manila",
+  "ending": "cliffhanger",
+  "previous_episode": null,
+  "next_episode": "010-truth-crossing-p2",
+  "platforms": {
+    "youtube": {
+      "title": "The Monster Behind the Red Door | Part 1",
+      "description": "In this town, the rule is simple: horror controls every street, and Vera is the only person who notices. Vera tests the rule with the town's central object, and Kian sees the first impossible consequence.\n\nPart 1 of 2. What will they do next? Part 2 at 6 AM.\n\n#InThisTown #3DAnimation #BlockClip#shorts"
+    },
+    "facebook": {
+      "title": "The Monster Behind the Red Door | Part 1",
+      "description": "In this town, the rule is simple: horror controls every street, and Vera is the only person who notices. Vera tests the rule with the town's central object, and Kian sees the first impossible consequence.\n\nPart 1 of 2. What will they do next? Part 2 at 6 AM.\n\n#InThisTown #3DAnimation #BlockClip#Reels"
+    }
+  }
+}

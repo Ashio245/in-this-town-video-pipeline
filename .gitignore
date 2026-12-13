@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+output/*
+!output/.gitkeep
+*.log
+.DS_Store
+
+.env
+
+# Local/private production inputs and migration backups
+input/
+queue_backups/
+.playwright-cli/
+
+# Python caches
+__pycache__/
+*.py[cod]

@@ -1,0 +1,2018 @@
+{
+  "title": "The Rain That Remembered Everything | Part 1",
+  "duration": 52.0,
+  "background": "#6bb7d8",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "52f21fca3c6360253f2760dcd55d8d6527751922abc6626af5c742dbbd7d1ed3",
+  "scenes": [
+    {
+      "start": 0,
+      "duration": 4,
+      "narration": "In this town, rain remembers every secret, and Mjay is the only person the clouds cannot erase.",
+      "narration_words": [
+        0,
+        17
+      ],
+      "shot_intent": "Mjay touches a rain gauge; a secret token remains while the cloud eraser fails.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "story_inspect",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.55,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "pop",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "rain-gauge-1",
+              "shape": "cylinder",
+              "position": [
+                0,
+                0.9,
+                0
+              ],
+              "size": [
+                1,
+                1.8,
+                1
+              ],
+              "color": "#60a5fa"
+            },
+            {
+              "id": "secret-token-1",
+              "shape": "sign",
+              "text": "SECRET",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                1.8,
+                0.6,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.2,
+                  "end": 0.8,
+                  "from": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    2.5,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cloud-erase-1",
+              "shape": "box",
+              "position": [
+                0,
+                3.2,
+                0
+              ],
+              "size": [
+                3,
+                0.5,
+                1
+              ],
+              "color": "#cbd5e1",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.35,
+                  "end": 0.9,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.1,
+                    0.1,
+                    0.1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "rain-gauge-1",
+          "secret-token-1",
+          "cloud-erase-1"
+        ],
+        "expected": "The secret token rises while the cloud eraser shrinks away."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 4,
+      "duration": 4,
+      "narration": "Mjay hides a red umbrella under the clocktower before the first drop falls.",
+      "narration_words": [
+        17,
+        30
+      ],
+      "shot_intent": "Mjay slides the red umbrella beneath the clocktower base before the rain prop drops.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    2.5,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    2.5,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "clocktower-2",
+              "shape": "box",
+              "position": [
+                0,
+                2.5,
+                0
+              ],
+              "size": [
+                2,
+                5,
+                2
+              ],
+              "color": "#64748b"
+            },
+            {
+              "id": "red-umbrella-2",
+              "shape": "sign",
+              "text": "UMBRELLA",
+              "position": [
+                1,
+                0.5,
+                0
+              ],
+              "size": [
+                1.5,
+                0.5,
+                0.1
+              ],
+              "color": "#dc2626",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.15,
+                  "end": 0.7,
+                  "from": [
+                    1,
+                    0.5,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0.4,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "first-drop-2",
+              "shape": "cylinder",
+              "position": [
+                0,
+                4.5,
+                0
+              ],
+              "size": [
+                0.2,
+                0.5,
+                0.2
+              ],
+              "color": "#60a5fa",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.35,
+                  "end": 0.9,
+                  "from": [
+                    0,
+                    4.5,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    3,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "clocktower-2",
+          "red-umbrella-2",
+          "first-drop-2"
+        ],
+        "expected": "The umbrella moves under the tower before the first drop descends."
+      },
+      "cameraPosition": [
+        0.117,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.333,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 8,
+      "duration": 4,
+      "narration": "The rain hits the roof and spells his secret across every window in town.",
+      "narration_words": [
+        30,
+        44
+      ],
+      "shot_intent": "Rain drops contact the roof and a secret sign expands across window panels.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "town-roof-3",
+              "shape": "box",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                5,
+                0.3,
+                3
+              ],
+              "color": "#475569"
+            },
+            {
+              "id": "secret-windows-3",
+              "shape": "sign",
+              "text": "MJAY'S SECRET",
+              "position": [
+                0,
+                1.2,
+                0
+              ],
+              "size": [
+                4,
+                0.8,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.2,
+                  "end": 0.8,
+                  "from": [
+                    0.2,
+                    0.2,
+                    0.2
+                  ],
+                  "to": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "town-roof-3",
+          "secret-windows-3"
+        ],
+        "expected": "The roof triggers the secret window sign to expand across town."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 12,
+      "duration": 4,
+      "narration": "He folds the umbrella open, and the words slide onto its fabric instead.",
+      "narration_words": [
+        44,
+        57
+      ],
+      "shot_intent": "Mjay opens the umbrella; the secret lettering slides from the roof onto its canopy.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "umbrella-canopy-4",
+              "shape": "sign",
+              "text": "SECRET",
+              "position": [
+                0,
+                1,
+                0
+              ],
+              "size": [
+                2.5,
+                0.6,
+                0.1
+              ],
+              "color": "#dc2626",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.15,
+                  "end": 0.7,
+                  "from": [
+                    0.2,
+                    0.2,
+                    0.2
+                  ],
+                  "to": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sliding-words-4",
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                0
+              ],
+              "size": [
+                0.4,
+                0.4,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.25,
+                  "end": 0.75,
+                  "from": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    1.2,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "umbrella-canopy-4",
+          "sliding-words-4"
+        ],
+        "expected": "The lettering slides down onto the opened umbrella canopy."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 16,
+      "duration": 4,
+      "narration": "Then Nola grabs the handle, and the umbrella starts raining memories upward into the clouds.",
+      "narration_words": [
+        57,
+        72
+      ],
+      "shot_intent": "Nola grabs the handle; memory blocks travel upward from the umbrella into the cloud.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "idle"
+        },
+        {
+          "id": "Nola",
+          "role": "citizen",
+          "color": "#e11d48",
+          "pants": "#312e81",
+          "skin": "#c08457",
+          "hair": "#422006",
+          "hairStyle": "long",
+          "face": "panicked",
+          "position": [
+            1,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.55,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "umbrella-handle-5",
+              "shape": "box",
+              "position": [
+                0,
+                0.8,
+                0
+              ],
+              "size": [
+                0.2,
+                1.5,
+                0.2
+              ],
+              "color": "#7f1d1d",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0.4,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "upward-memory-5",
+              "shape": "box",
+              "position": [
+                0,
+                1.8,
+                0
+              ],
+              "size": [
+                0.4,
+                0.4,
+                0.4
+              ],
+              "color": "#a7f3d0",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.25,
+                  "end": 0.9,
+                  "from": [
+                    0,
+                    1.8,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    4,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cloud-5",
+              "shape": "box",
+              "position": [
+                0,
+                4,
+                0
+              ],
+              "size": [
+                3,
+                0.6,
+                1
+              ],
+              "color": "#cbd5e1"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "umbrella-handle-5",
+          "upward-memory-5",
+          "cloud-5"
+        ],
+        "expected": "Taking the handle sends the memory block upward into the cloud."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 20,
+      "duration": 4,
+      "narration": "A giant puddle rises behind them, carrying a locked suitcase marked Mjay.",
+      "narration_words": [
+        72,
+        84
+      ],
+      "shot_intent": "A puddle block rises and carries the marked suitcase into the pair's path.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.55,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "Nola",
+          "role": "citizen",
+          "color": "#e11d48",
+          "pants": "#312e81",
+          "skin": "#c08457",
+          "hair": "#422006",
+          "hairStyle": "long",
+          "face": "shocked",
+          "position": [
+            1,
+            0,
+            0.8
+          ],
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "rising-puddle-6",
+              "shape": "box",
+              "position": [
+                0,
+                0.2,
+                0
+              ],
+              "size": [
+                4,
+                0.2,
+                2
+              ],
+              "color": "#60a5fa",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.15,
+                  "end": 0.75,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    1,
+                    8,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "marked-suitcase-6",
+              "shape": "box",
+              "position": [
+                0,
+                0.6,
+                0
+              ],
+              "size": [
+                1.4,
+                0.8,
+                1
+              ],
+              "color": "#7c2d12",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.3,
+                  "end": 0.8,
+                  "from": [
+                    0,
+                    0.6,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    1.6,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mjay-mark-6",
+              "shape": "sign",
+              "text": "MJAY",
+              "position": [
+                0,
+                1.2,
+                0.5
+              ],
+              "size": [
+                0.8,
+                0.3,
+                0.1
+              ],
+              "color": "#fef08a"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "rising-puddle-6",
+          "marked-suitcase-6",
+          "mjay-mark-6"
+        ],
+        "expected": "The puddle rises and visibly lifts the marked suitcase behind them."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 24,
+      "duration": 4,
+      "narration": "Mjay opens it, and tomorrow's thunder rolls out before today's lightning.",
+      "narration_words": [
+        84,
+        95
+      ],
+      "shot_intent": "Mjay opens the suitcase; a thunder block exits before the lightning block appears.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "future-suitcase-7",
+              "shape": "box",
+              "position": [
+                0,
+                0.8,
+                0
+              ],
+              "size": [
+                1.5,
+                0.9,
+                1
+              ],
+              "color": "#7c2d12",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.2,
+                  "end": 0.55,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0.7,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "tomorrow-thunder-7",
+              "shape": "wedge",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                1.5,
+                0.5,
+                0.5
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.35,
+                  "end": 0.8,
+                  "from": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "to": [
+                    1.8,
+                    2,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "today-lightning-7",
+              "shape": "wedge",
+              "position": [
+                2,
+                3,
+                0
+              ],
+              "size": [
+                0.4,
+                1,
+                0.4
+              ],
+              "color": "#a5f3fc",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.7,
+                  "end": 0.95,
+                  "from": [
+                    0.1,
+                    0.1,
+                    0.1
+                  ],
+                  "to": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "future-suitcase-7",
+          "tomorrow-thunder-7",
+          "today-lightning-7"
+        ],
+        "expected": "The future thunder leaves the opened case before today's lightning appears."
+      },
+      "cameraPosition": [
+        0.233,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.667,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 28,
+      "duration": 4,
+      "narration": "Nola points at the clocktower as its hands spin backward.",
+      "narration_words": [
+        95,
+        105
+      ],
+      "shot_intent": "Nola points; the clock hands rotate backward around the tower face.",
+      "actors": [
+        {
+          "id": "Nola",
+          "role": "citizen",
+          "color": "#e11d48",
+          "pants": "#312e81",
+          "skin": "#c08457",
+          "hair": "#422006",
+          "hairStyle": "long",
+          "face": "panicked",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "point"
+        }
+      ],
+      "camera": "lowAngle",
+      "environment": "story",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "clocktower-8",
+              "shape": "box",
+              "position": [
+                0,
+                2.5,
+                0
+              ],
+              "size": [
+                2,
+                5,
+                2
+              ],
+              "color": "#64748b"
+            },
+            {
+              "id": "backward-hands-8",
+              "shape": "wedge",
+              "position": [
+                0,
+                4.2,
+                0
+              ],
+              "size": [
+                0.2,
+                1.5,
+                0.2
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.15,
+                  "end": 0.9,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0,
+                    -6.28
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "clocktower-8",
+          "backward-hands-8"
+        ],
+        "expected": "The clock hands visibly rotate backward when Nola points."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 32,
+      "duration": 4,
+      "narration": "The rain stops, but every secret remains floating above the street.",
+      "narration_words": [
+        105,
+        116
+      ],
+      "shot_intent": "The rain stream retracts while secret cards remain suspended over the street.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    3.0,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    3.0,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "stopped-rain-9",
+              "shape": "box",
+              "position": [
+                0,
+                3,
+                0
+              ],
+              "size": [
+                3,
+                0.2,
+                2
+              ],
+              "color": "#60a5fa",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.1,
+                    0.1,
+                    0.1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "floating-secrets-9",
+              "shape": "sign",
+              "text": "SECRETS",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                2.5,
+                0.6,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.35,
+                  "end": 0.9,
+                  "from": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    3,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "stopped-rain-9",
+          "floating-secrets-9"
+        ],
+        "expected": "The rain vanishes while the secret sign remains suspended."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 36,
+      "duration": 4,
+      "narration": "Mjay reaches for the suitcase, and the clouds lower like a closing door.",
+      "narration_words": [
+        116,
+        129
+      ],
+      "shot_intent": "Mjay reaches for the case; the cloud barrier descends between him and the street.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    1.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    1.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "suitcase-10",
+              "shape": "box",
+              "position": [
+                1,
+                1,
+                0
+              ],
+              "size": [
+                1.4,
+                0.8,
+                1
+              ],
+              "color": "#7c2d12",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.2,
+                  "end": 0.65,
+                  "from": [
+                    1,
+                    1,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cloud-door-10",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                0
+              ],
+              "size": [
+                4,
+                0.8,
+                2
+              ],
+              "color": "#cbd5e1",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.35,
+                  "end": 0.9,
+                  "from": [
+                    0,
+                    3.5,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    1.5,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "suitcase-10",
+          "cloud-door-10"
+        ],
+        "expected": "The case moves toward Mjay as the cloud door lowers to block him."
+      },
+      "cameraPosition": [
+        0.175,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.5,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 40,
+      "duration": 4,
+      "narration": "Inside the lid, he finds his own voice whispering the rule.",
+      "narration_words": [
+        129,
+        140
+      ],
+      "shot_intent": "Mjay opens the lid; a voice plaque rises from inside the suitcase.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_inspect",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "open-lid-11",
+              "shape": "box",
+              "position": [
+                0,
+                1,
+                0
+              ],
+              "size": [
+                1.5,
+                0.1,
+                1
+              ],
+              "color": "#92400e",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.15,
+                  "end": 0.6,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0.8,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "voice-plaque-11",
+              "shape": "sign",
+              "text": "THE STORM COLLECTS",
+              "position": [
+                0,
+                1.2,
+                0
+              ],
+              "size": [
+                2.6,
+                0.7,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.45,
+                  "end": 0.9,
+                  "from": [
+                    0,
+                    1.2,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    2,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "open-lid-11",
+          "voice-plaque-11"
+        ],
+        "expected": "The lid opens and the voice plaque rises from inside."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 44,
+      "duration": 4,
+      "narration": "The voice says the storm is not remembering secrets; it is collecting witnesses.",
+      "narration_words": [
+        140,
+        153
+      ],
+      "shot_intent": "The voice plaque flips from REMEMBERING to COLLECTING while witness tokens gather around it.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "storm-rule-12",
+              "shape": "sign",
+              "text": "COLLECT WITNESSES",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                3.2,
+                0.8,
+                0.1
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.2,
+                  "end": 0.65,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0.5,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "witness-tokens-12",
+              "shape": "box",
+              "position": [
+                -1,
+                1,
+                0
+              ],
+              "size": [
+                0.4,
+                0.4,
+                0.4
+              ],
+              "color": "#a7f3d0",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.35,
+                  "end": 0.9,
+                  "from": [
+                    -1,
+                    1,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    2,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "storm-rule-12",
+          "witness-tokens-12"
+        ],
+        "expected": "The rule flips to collecting and witness tokens converge on it."
+      },
+      "cameraPosition": [
+        -0.175,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        -0.5,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 48,
+      "duration": 4,
+      "narration": "Then the clocktower strikes thirteen, and the umbrella opens by itself.",
+      "narration_words": [
+        153,
+        164
+      ],
+      "shot_intent": "The clocktower hand reaches thirteen and the closed umbrella snaps open without an actor.",
+      "actors": [
+        {
+          "id": "Mjay",
+          "role": "citizen",
+          "color": "#0f766e",
+          "pants": "#1e293b",
+          "skin": "#8d5524",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            1
+          ],
+          "animation": "fall"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "thirteen-clock-13",
+              "shape": "sign",
+              "text": "13",
+              "position": [
+                0,
+                3,
+                0
+              ],
+              "size": [
+                1,
+                1,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.2,
+                  "end": 0.65,
+                  "from": [
+                    0.4,
+                    0.4,
+                    0.4
+                  ],
+                  "to": [
+                    1.3,
+                    1.3,
+                    1.3
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "self-opening-umbrella-13",
+              "shape": "sign",
+              "text": "OPEN",
+              "position": [
+                0,
+                1.2,
+                0
+              ],
+              "size": [
+                2,
+                0.6,
+                0.1
+              ],
+              "color": "#dc2626",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.45,
+                  "end": 0.95,
+                  "from": [
+                    0.2,
+                    0.2,
+                    0.2
+                  ],
+                  "to": [
+                    1.2,
+                    1.2,
+                    1.2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "thirteen-clock-13",
+          "self-opening-umbrella-13"
+        ],
+        "expected": "The thirteen marker expands and the umbrella opens by itself for the cliffhanger."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    }
+  ]
+}

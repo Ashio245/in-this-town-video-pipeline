@@ -1,0 +1,4237 @@
+{
+  "title": "The Power That Ages the Town | Part 2",
+  "duration": 38.4,
+  "background": "#83d9f3",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "bb44a9f2449894ee3210ed3ed47e788dbdd83857c41656f391435cea8ef94bb8",
+  "scenes": [
+    {
+      "start": 0.0,
+      "duration": 3.2,
+      "narration": "In this town, the second power core chooses its owner at midnight\u2014and it has chosen Nova.",
+      "narration_words": [
+        0,
+        16
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "power-core-0",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "spark-0-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-0-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-0",
+              "shape": "sign",
+              "text": "POWER CORE",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-0",
+          "spark-0-0",
+          "spark-0-1",
+          "power-sign-0"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 3.2,
+      "duration": 3.2,
+      "narration": "Rook cuts the cable, but the core reroutes the charge through every streetlight in town.",
+      "narration_words": [
+        16,
+        31
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "walk"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "power-core-1",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.1,
+                    2.1,
+                    2.1
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "spark-1-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-1-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-1",
+              "shape": "sign",
+              "text": "ONE USE = ONE YEAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-1",
+          "spark-1-0",
+          "spark-1-1",
+          "power-sign-1"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 6.4,
+      "duration": 3.2,
+      "narration": "Nova's shadow attacks first, copying every move and making each one twice as dangerous.",
+      "narration_words": [
+        31,
+        45
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "power-core-2",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1.2,
+                    -1.5
+                  ],
+                  "to": [
+                    2.4,
+                    1.2,
+                    -1.5
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "spark-2-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-2-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-2",
+              "shape": "sign",
+              "text": "ONE USE = ONE YEAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-2",
+          "spark-2-0",
+          "spark-2-1",
+          "power-sign-2"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 9.6,
+      "duration": 3.2,
+      "narration": "They lure it into the market, where the frozen clocks suddenly begin counting backward.",
+      "narration_words": [
+        45,
+        59
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "lowAngle",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "power-core-3",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "spark-3-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-3-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-3",
+              "shape": "sign",
+              "text": "POWER CORE",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-3",
+          "spark-3-0",
+          "spark-3-1",
+          "power-sign-3"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 12.8,
+      "duration": 3.2,
+      "narration": "The old power station opens like a mouth and reveals a room packed with stolen years.",
+      "narration_words": [
+        59,
+        75
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "overhead",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "power-core-4",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.1,
+                    2.1,
+                    2.1
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "spark-4-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-4-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-4",
+              "shape": "sign",
+              "text": "ONE USE = ONE YEAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-4",
+          "spark-4-0",
+          "spark-4-1",
+          "power-sign-4"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 16.0,
+      "duration": 3.2,
+      "narration": "Rook finds his missing year inside a glass battery, still screaming when he touches it.",
+      "narration_words": [
+        75,
+        90
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "jump"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "power-core-5",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1.2,
+                    -1.5
+                  ],
+                  "to": [
+                    2.4,
+                    1.2,
+                    -1.5
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "spark-5-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-5-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-5",
+              "shape": "sign",
+              "text": "ONE USE = ONE YEAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-5",
+          "spark-5-0",
+          "spark-5-1",
+          "power-sign-5"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 19.2,
+      "duration": 3.2,
+      "narration": "Nova breaks the battery, and the released year slams into the core like a lightning bolt.",
+      "narration_words": [
+        90,
+        106
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "power-core-6",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "spark-6-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-6-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-6",
+              "shape": "sign",
+              "text": "POWER CORE",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-6",
+          "spark-6-0",
+          "spark-6-1",
+          "power-sign-6"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 22.4,
+      "duration": 3.2,
+      "narration": "The storm stops\u2014but the shadow steps out wearing Nova's face and claims the town's last power.",
+      "narration_words": [
+        106,
+        122
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "power-core-7",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.1,
+                    2.1,
+                    2.1
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "spark-7-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-7-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-7",
+              "shape": "sign",
+              "text": "ONE USE = ONE YEAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-7",
+          "spark-7-0",
+          "spark-7-1",
+          "power-sign-7"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 25.6,
+      "duration": 3.2,
+      "narration": "Nova chooses to lose the power instead of sacrificing anyone, and the core finally cracks.",
+      "narration_words": [
+        122,
+        137
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "power-core-8",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1.2,
+                    -1.5
+                  ],
+                  "to": [
+                    2.4,
+                    1.2,
+                    -1.5
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "spark-8-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-8-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-8",
+              "shape": "sign",
+              "text": "ONE USE = ONE YEAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-8",
+          "spark-8-0",
+          "spark-8-1",
+          "power-sign-8"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 28.8,
+      "duration": 3.2,
+      "narration": "Every stolen year rushes home, aging the buildings while the people stay young.",
+      "narration_words": [
+        137,
+        150
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "lowAngle",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "power-core-9",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "spark-9-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-9-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-9",
+              "shape": "sign",
+              "text": "POWER CORE",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-9",
+          "spark-9-0",
+          "spark-9-1",
+          "power-sign-9"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 32.0,
+      "duration": 3.2,
+      "narration": "The shadow vanishes, leaving one glowing fingerprint on the door for the next owner.",
+      "narration_words": [
+        150,
+        164
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "power-core-10",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.1,
+                    2.1,
+                    2.1
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "spark-10-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-10-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-10",
+              "shape": "sign",
+              "text": "ONE USE = ONE YEAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-10",
+          "spark-10-0",
+          "spark-10-1",
+          "power-sign-10"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 35.2,
+      "duration": 3.2,
+      "narration": "The town survives without powers\u2014until the fingerprint moves by itself and points back to the core.",
+      "narration_words": [
+        164,
+        180
+      ],
+      "shot_intent": "One physical powers action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "spin"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#a9c7d2"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "power-core-11",
+              "shape": "box",
+              "position": [
+                0,
+                1.2,
+                -1.5
+              ],
+              "size": [
+                2.4,
+                2.1,
+                0.8
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1.2,
+                    -1.5
+                  ],
+                  "to": [
+                    2.4,
+                    1.2,
+                    -1.5
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "spark-11-0",
+              "shape": "box",
+              "position": [
+                -1.3,
+                2.7,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "spark-11-1",
+              "shape": "box",
+              "position": [
+                1.3,
+                2.95,
+                -1.3
+              ],
+              "size": [
+                0.16,
+                1.2,
+                0.16
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "power-sign-11",
+              "shape": "sign",
+              "text": "ONE USE = ONE YEAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "power-core-11",
+          "spark-11-0",
+          "spark-11-1",
+          "power-sign-11"
+        ],
+        "expected": "The named powers prop visibly changes during this beat."
+      }
+    }
+  ]
+}

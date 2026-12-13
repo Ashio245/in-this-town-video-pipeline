@@ -1,0 +1,63 @@
+{
+  "title": "Two-second pipeline test",
+  "duration": 2.0,
+  "background": "#6fd6ff",
+  "scenes": [
+    {
+      "start": 0,
+      "duration": 1.0,
+      "camera": "wide_town",
+      "cameraTarget": [0, 3.0, 0],
+      "sfx": "pop",
+      "props": [
+        { "model": "assets/models/town/construction-cone.glb", "position": [3.1, 0.14, 1.8], "scale": 4.5 }
+      ],
+      "actors": [
+        {
+          "id": "mayor",
+          "role": "mayor",
+          "color": "#ff315f",
+          "skin": "#f3bd83",
+          "face": "happy",
+          "position": [-1.4, 0, 0.4],
+          "animation": "walk"
+        },
+        {
+          "id": "citizen",
+          "role": "neighbor",
+          "color": "#38bdf8",
+          "pants": "#1e293b",
+          "skin": "#f2c18d",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [1.8, 0, -0.8],
+          "animation": "jump"
+        }
+      ]
+    },
+    {
+      "start": 1.0,
+      "duration": 1.0,
+      "camera": "closeup_face",
+      "cameraTarget": [0, 4.3, 0],
+      "shake": 0.2,
+      "zoom": 1.08,
+      "sfxEvents": [
+        { "type": "whoosh", "offset": 0.0, "volume": 0.24 },
+        { "type": "ding", "offset": 0.35, "volume": 0.22 }
+      ],
+      "actors": [
+        {
+          "id": "mayor",
+          "role": "mayor",
+          "color": "#ff315f",
+          "skin": "#f3bd83",
+          "face": "panicked",
+          "position": [0, 0, 0],
+          "animation": "panic"
+        }
+      ]
+    }
+  ]
+}

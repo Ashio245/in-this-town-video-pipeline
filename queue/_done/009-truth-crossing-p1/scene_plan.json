@@ -1,0 +1,5028 @@
+{
+  "title": "The Monster Behind the Red Door | Part 1",
+  "duration": 38.4,
+  "background": "#83d9f3",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "9f831b1a7035dd17c9ba1fbd9fc8d360504411bbba5efe7f20ac96cbf53db99b",
+  "scenes": [
+    {
+      "start": 0.0,
+      "duration": 3.2,
+      "narration": "In this town, the rule is simple: horror controls every street, and Vera is the only person who notices.",
+      "narration_words": [
+        0,
+        19
+      ],
+      "shot_intent": "In this town, the rule is simple: horror controls every street, and Vera is the only person who notices. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "secret-notebook",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "secret-notebook-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#7ed5dd"
+                },
+                {
+                  "id": "secret-notebook-writing",
+                  "shape": "sign",
+                  "text": "PRIVATE SECRET",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.6,
+                0,
+                1
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    -1.6,
+                    0,
+                    1
+                  ],
+                  "to": [
+                    -0.3,
+                    1.2,
+                    1
+                  ],
+                  "start": 0.2,
+                  "end": 0.7
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "In this town, the rule is simple: horror controls every street, and Vera is the only person who notices. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 3.2,
+      "duration": 3.2,
+      "narration": "Vera tests the rule with the town's central object, and Kian sees the first impossible consequence.",
+      "narration_words": [
+        19,
+        35
+      ],
+      "shot_intent": "Vera tests the rule with the town's central object, and Kian sees the first impossible consequence. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "walk",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    -0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    -0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            -0.65,
+            1.65,
+            -1.35
+          ]
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "confession-mic",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "confession-mic-stand",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.1,
+                    3.4,
+                    0.12
+                  ],
+                  "color": "#28384d"
+                },
+                {
+                  "id": "confession-mic-mic",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.5,
+                    0.1
+                  ],
+                  "size": [
+                    0.55,
+                    0.3,
+                    0.6
+                  ],
+                  "color": "#172033"
+                }
+              ],
+              "position": [
+                -1.5,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "queued-secret",
+              "shape": "sign",
+              "text": "SECRETS QUEUED",
+              "subtext": "",
+              "position": [
+                1.8,
+                4.4,
+                -2.7
+              ],
+              "size": [
+                3,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "Vera tests the rule with the town's central object, and Kian sees the first impossible consequence. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 6.4,
+      "duration": 3.2,
+      "narration": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone.",
+      "narration_words": [
+        35,
+        51
+      ],
+      "shot_intent": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.65,
+            1.65,
+            -1.35
+          ]
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "crossing-ticket",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "crossing-ticket-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#ffea9b"
+                },
+                {
+                  "id": "crossing-ticket-writing",
+                  "shape": "sign",
+                  "text": "SHORTCUT",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.5,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "scar-sign",
+              "shape": "sign",
+              "text": "LIE SCAR",
+              "subtext": "",
+              "position": [
+                2.2,
+                3.2,
+                -2.5
+              ],
+              "size": [
+                2.5,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 9.6,
+      "duration": 3.2,
+      "narration": "They try to reverse it, but the consequence jumps from one person to the entire block.",
+      "narration_words": [
+        51,
+        67
+      ],
+      "shot_intent": "They try to reverse it, but the consequence jumps from one person to the entire block. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.65,
+            1.65,
+            -1.35
+          ]
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "block-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "block-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "block-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "block-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "block-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "block-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "block-sign",
+              "shape": "sign",
+              "text": "BLOCK LOCKED",
+              "subtext": "",
+              "position": [
+                0,
+                5.2,
+                -3
+              ],
+              "size": [
+                3,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "They try to reverse it, but the consequence jumps from one person to the entire block. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 12.8,
+      "duration": 3.2,
+      "narration": "Then the town landmark reacts, proving the rule has been waiting for Vera to make one mistake.",
+      "narration_words": [
+        67,
+        84
+      ],
+      "shot_intent": "Then the town landmark reacts, proving the rule has been waiting for Vera to make one mistake. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "overhead",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "reacting-landmark",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "reacting-landmark-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "reacting-landmark-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "reacting-landmark-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "reacting-landmark-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "reacting-landmark-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "reacting-landmark-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "reacting-landmark-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "reacting-landmark-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "reacting-landmark-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "reacting-landmark-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "reacting-landmark-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -6
+              ]
+            },
+            {
+              "id": "mistake-sign",
+              "shape": "sign",
+              "text": "ONE MISTAKE",
+              "subtext": "",
+              "position": [
+                0,
+                5.6,
+                -3
+              ],
+              "size": [
+                3,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "Then the town landmark reacts, proving the rule has been waiting for Vera to make one mistake. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 16.0,
+      "duration": 3.2,
+      "narration": "Kian finds a hidden instruction that promises safety but demands a terrible price.",
+      "narration_words": [
+        84,
+        97
+      ],
+      "shot_intent": "Kian finds a hidden instruction that promises safety but demands a terrible price. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "jump",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    -1.15,
+                    1.55,
+                    0.65
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    -1.15,
+                    1.55,
+                    0.65
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            -1.15,
+            1.55,
+            0.65
+          ]
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "hidden-instruction",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "hidden-instruction-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#ffea9b"
+                },
+                {
+                  "id": "hidden-instruction-writing",
+                  "shape": "sign",
+                  "text": "PAY THE PRICE",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.5,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "price-coin",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "price-coin-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                1.3,
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "Kian finds a hidden instruction that promises safety but demands a terrible price. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 19.2,
+      "duration": 3.2,
+      "narration": "The pair follows it through a second place where every prop confirms the rule is real.",
+      "narration_words": [
+        97,
+        113
+      ],
+      "shot_intent": "The pair follows it through a second place where every prop confirms the rule is real. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "proof-room",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "proof-room-floor",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    -0.12,
+                    0
+                  ],
+                  "size": [
+                    5,
+                    0.25,
+                    4
+                  ],
+                  "color": "#d4b28b"
+                },
+                {
+                  "id": "proof-room-column-2.4",
+                  "shape": "box",
+                  "position": [
+                    -2.4,
+                    2,
+                    -1.7
+                  ],
+                  "size": [
+                    0.2,
+                    4,
+                    0.2
+                  ],
+                  "color": "#7ba8d4"
+                },
+                {
+                  "id": "proof-room-column2.4",
+                  "shape": "box",
+                  "position": [
+                    2.4,
+                    2,
+                    -1.7
+                  ],
+                  "size": [
+                    0.2,
+                    4,
+                    0.2
+                  ],
+                  "color": "#7ba8d4"
+                },
+                {
+                  "id": "proof-room-rear",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    -1.9
+                  ],
+                  "size": [
+                    5,
+                    4,
+                    0.15
+                  ],
+                  "color": "#9ccdd8"
+                },
+                {
+                  "id": "proof-room-roof",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    4.1,
+                    0
+                  ],
+                  "size": [
+                    5,
+                    0.18,
+                    4
+                  ],
+                  "color": "#e0a085"
+                },
+                {
+                  "id": "proof-room-bed",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "proof-room-bed-frame",
+                      "shape": "box",
+                      "position": [
+                        0,
+                        0.65,
+                        0
+                      ],
+                      "size": [
+                        2.4,
+                        0.3,
+                        3.5
+                      ],
+                      "color": "#8b5d40"
+                    },
+                    {
+                      "id": "proof-room-bed-mattress",
+                      "shape": "box",
+                      "position": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "size": [
+                        2.3,
+                        0.5,
+                        3.4
+                      ],
+                      "color": "#8dc6e9"
+                    },
+                    {
+                      "id": "proof-room-bed-pillow",
+                      "shape": "box",
+                      "position": [
+                        0,
+                        1.4,
+                        -1.1
+                      ],
+                      "size": [
+                        1.9,
+                        0.35,
+                        0.7
+                      ],
+                      "color": "#fff6eb"
+                    },
+                    {
+                      "id": "proof-room-bed-leg(-1, -1.4)",
+                      "shape": "box",
+                      "position": [
+                        -1,
+                        0.3,
+                        -1.4
+                      ],
+                      "size": [
+                        0.22,
+                        0.6,
+                        0.22
+                      ],
+                      "color": "#704c33"
+                    },
+                    {
+                      "id": "proof-room-bed-leg(-1, 1.4)",
+                      "shape": "box",
+                      "position": [
+                        -1,
+                        0.3,
+                        1.4
+                      ],
+                      "size": [
+                        0.22,
+                        0.6,
+                        0.22
+                      ],
+                      "color": "#704c33"
+                    },
+                    {
+                      "id": "proof-room-bed-leg(1, -1.4)",
+                      "shape": "box",
+                      "position": [
+                        1,
+                        0.3,
+                        -1.4
+                      ],
+                      "size": [
+                        0.22,
+                        0.6,
+                        0.22
+                      ],
+                      "color": "#704c33"
+                    },
+                    {
+                      "id": "proof-room-bed-leg(1, 1.4)",
+                      "shape": "box",
+                      "position": [
+                        1,
+                        0.3,
+                        1.4
+                      ],
+                      "size": [
+                        0.22,
+                        0.6,
+                        0.22
+                      ],
+                      "color": "#704c33"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ]
+            },
+            {
+              "id": "proof-sign",
+              "shape": "sign",
+              "text": "EVERY PROP AGREES",
+              "subtext": "",
+              "position": [
+                0,
+                5.5,
+                -3
+              ],
+              "size": [
+                4,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "The pair follows it through a second place where every prop confirms the rule is real. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 22.4,
+      "duration": 3.2,
+      "narration": "A stranger arrives and repeats Vera's private thought before the next object moves by itself.",
+      "narration_words": [
+        113,
+        128
+      ],
+      "shot_intent": "A stranger arrives and repeats Vera's private thought before the next object moves by itself. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "stranger-mic",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "stranger-mic-stand",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.1,
+                    3.4,
+                    0.12
+                  ],
+                  "color": "#28384d"
+                },
+                {
+                  "id": "stranger-mic-mic",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.5,
+                    0.1
+                  ],
+                  "size": [
+                    0.55,
+                    0.3,
+                    0.6
+                  ],
+                  "color": "#172033"
+                }
+              ],
+              "position": [
+                1.8,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "thought-sign",
+              "shape": "sign",
+              "text": "I KNOW YOUR THOUGHT",
+              "subtext": "",
+              "position": [
+                0,
+                5.4,
+                -3
+              ],
+              "size": [
+                4,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "A stranger arrives and repeats Vera's private thought before the next object moves by itself. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 25.6,
+      "duration": 3.2,
+      "narration": "Vera chooses the risky solution, and the town physically rearranges around the decision.",
+      "narration_words": [
+        128,
+        141
+      ],
+      "shot_intent": "Vera chooses the risky solution, and the town physically rearranges around the decision. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.65,
+            1.65,
+            -1.35
+          ]
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "risky-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "risky-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "risky-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "risky-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "tracks": [
+                    {
+                      "channel": "rotation",
+                      "from": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "to": [
+                        0,
+                        0,
+                        -1.4
+                      ],
+                      "start": 0.25,
+                      "end": 0.75
+                    }
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rearranging-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rearranging-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "rearranging-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "rearranging-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "rearranging-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "rearranging-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "rearranging-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "rearranging-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "rearranging-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "rearranging-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "rearranging-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "rearranging-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -6
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "Vera chooses the risky solution, and the town physically rearranges around the decision. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 28.8,
+      "duration": 3.2,
+      "narration": "The crowd escapes, but the central object keeps counting down after the street goes quiet.",
+      "narration_words": [
+        141,
+        156
+      ],
+      "shot_intent": "The crowd escapes, but the central object keeps counting down after the street goes quiet. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "countdown",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "countdown-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#ffea9b"
+                },
+                {
+                  "id": "countdown-writing",
+                  "shape": "sign",
+                  "text": "00:10",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.6,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "count-sign",
+              "shape": "sign",
+              "text": "COUNTDOWN",
+              "subtext": "",
+              "position": [
+                1.5,
+                4.8,
+                -3
+              ],
+              "size": [
+                2.8,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "The crowd escapes, but the central object keeps counting down after the street goes quiet. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 32.0,
+      "duration": 3.2,
+      "narration": "Kian admits the first test was deliberate and points toward the place nobody enters.",
+      "narration_words": [
+        156,
+        170
+      ],
+      "shot_intent": "Kian admits the first test was deliberate and points toward the place nobody enters. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    -1.15,
+                    1.55,
+                    0.65
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    -1.15,
+                    1.55,
+                    0.65
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            -1.15,
+            1.55,
+            0.65
+          ]
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "deliberate-test",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "deliberate-test-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#ffea9b"
+                },
+                {
+                  "id": "deliberate-test-writing",
+                  "shape": "sign",
+                  "text": "FIRST TEST",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.5,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "forbidden-place",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "forbidden-place-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "forbidden-place-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "forbidden-place-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "forbidden-place-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "forbidden-place-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "forbidden-place-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "forbidden-place-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "forbidden-place-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.3,
+                0,
+                -3
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "Kian admits the first test was deliberate and points toward the place nobody enters. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 35.2,
+      "duration": 3.2,
+      "narration": "Vera opens it, and something wakes up just before the town can answer.",
+      "narration_words": [
+        170,
+        183
+      ],
+      "shot_intent": "Vera opens it, and something wakes up just before the town can answer. Physical action and consequence are staged by truth-gate.",
+      "actors": [
+        {
+          "id": "Vera",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "spin",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.65,
+                    1.65,
+                    -1.35
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.65,
+            1.65,
+            -1.35
+          ]
+        },
+        {
+          "id": "Kian",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#899eae"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "truth-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "truth-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "truth-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "color": "#d34f54"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "truth-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "truth-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "truth-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "truth-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "truth-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "truth-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "CONFESS TO CROSS",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                5.5,
+                1,
+                0.1
+              ]
+            },
+            {
+              "id": "awakening-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "awakening-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "awakening-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "awakening-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "awakening-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "awakening-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "awakening-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "awakening-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "awakening-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ],
+                  "tracks": [
+                    {
+                      "channel": "rotation",
+                      "from": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "to": [
+                        0,
+                        -1.35,
+                        0
+                      ],
+                      "start": 0.35,
+                      "end": 0.85
+                    }
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "wake-sign",
+              "shape": "sign",
+              "text": "DO NOT ENTER",
+              "subtext": "",
+              "position": [
+                0,
+                6.2,
+                -3
+              ],
+              "size": [
+                3.5,
+                0.8,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "truth-gate"
+        ],
+        "expected": "Vera opens it, and something wakes up just before the town can answer. Physical action and consequence are staged by truth-gate. Visible object truth-gate changes state or causes the consequence."
+      }
+    }
+  ],
+  "lazyScenes": true
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>com.blockclip.publish</string>
+<key>ProgramArguments</key><array><string>/usr/bin/caffeinate</string><string>-i</string><string>/Users/emer/Downloads/vid/.venv/bin/python</string><string>-u</string><string>/Users/emer/Downloads/vid/scripts/pipeline.py</string><string>publish-next</string></array>
+<key>WorkingDirectory</key><string>/Users/emer/Downloads/vid</string>
+<key>StartCalendarInterval</key><array><dict><key>Hour</key><integer>0</integer><key>Minute</key><integer>30</integer><key>TimeZone</key><string>Asia/Manila</string></dict><dict><key>Hour</key><integer>6</integer><key>Minute</key><integer>0</integer><key>TimeZone</key><string>Asia/Manila</string></dict></array>
+<key>StandardOutPath</key><string>/Users/emer/Downloads/vid/output/logs/com.blockclip.publish.log</string>
+<key>StandardErrorPath</key><string>/Users/emer/Downloads/vid/output/logs/com.blockclip.publish.log</string>
+<key>EnvironmentVariables</key><dict><key>PATH</key><string>/opt/homebrew/bin:/opt/homebrew/opt/ffmpeg-full/bin:/Users/emer/.local/bin:/usr/local/bin:/usr/bin:/bin</string></dict>
+</dict></plist>

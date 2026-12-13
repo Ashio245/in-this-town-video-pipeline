@@ -1,0 +1,2148 @@
+{
+  "title": "The Power That Ages the Town | Part 2",
+  "duration": 38.4,
+  "background": "#83d9f3",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "866c9d68db781bc11c1e246b0f542d5a9914ceb87265e04817718c810146992b",
+  "scenes": [
+    {
+      "start": 0.0,
+      "duration": 3.2,
+      "narration": "In this town, everyone is born with one power, but every use steals a year from the town, but Nova and Rook have already triggered the final consequence.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "cameraPosition": [
+        -5,
+        5.5,
+        16
+      ],
+      "cameraTarget": [
+        0,
+        2,
+        -1
+      ],
+      "fov": 44,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-0",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-0",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-0",
+              "shape": "sign",
+              "text": "POWER CORE",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-0",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-0",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-0",
+              "shape": "box",
+              "position": [
+                1.5,
+                2.3,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-0"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        0,
+        28
+      ]
+    },
+    {
+      "start": 3.2,
+      "duration": 3.2,
+      "narration": "The danger arrives: the street forgets its own name. Meanwhile, the power core counts down in plain sight.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "walk"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "cameraPosition": [
+        4,
+        6.6,
+        20
+      ],
+      "cameraTarget": [
+        0,
+        3,
+        -1
+      ],
+      "fov": 47,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-1",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-1",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-1",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-1",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-1",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-1",
+              "shape": "box",
+              "position": [
+                1.5,
+                2.3,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-1"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        28,
+        46
+      ]
+    },
+    {
+      "start": 6.4,
+      "duration": 3.2,
+      "narration": "Rook tries to undo the first mistake, and the town answers by making it twice as large.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "cameraPosition": [
+        1,
+        7.7,
+        16
+      ],
+      "cameraTarget": [
+        0,
+        2,
+        -1
+      ],
+      "fov": 50,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-2",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-2",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-2",
+              "shape": "sign",
+              "text": "POWER CORE",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-2",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-2",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-2",
+              "shape": "box",
+              "position": [
+                0,
+                1,
+                -1.5
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1,
+                    -1.5
+                  ],
+                  "to": [
+                    2.5,
+                    2,
+                    -1.5
+                  ],
+                  "start": 0.2,
+                  "end": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-2"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        46,
+        63
+      ]
+    },
+    {
+      "start": 9.6,
+      "duration": 3.2,
+      "narration": "Nova sacrifices the obvious solution, but the rule takes something far more personal instead.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "cameraPosition": [
+        -2,
+        5.5,
+        20
+      ],
+      "cameraTarget": [
+        0,
+        3,
+        -1
+      ],
+      "fov": 44,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-3",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-3",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-3",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-3",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-3",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-3",
+              "shape": "box",
+              "position": [
+                1.5,
+                2.3,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.4,
+                    2.4,
+                    2.4
+                  ],
+                  "start": 0.2,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-3"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        63,
+        77
+      ]
+    },
+    {
+      "start": 12.8,
+      "duration": 3.2,
+      "narration": "They follow the hidden mark beneath the power core and find proof the town planned this.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "overhead",
+      "environment": "story",
+      "cameraPosition": [
+        -5,
+        6.6,
+        16
+      ],
+      "cameraTarget": [
+        0,
+        2,
+        -1
+      ],
+      "fov": 47,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-4",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-4",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-4",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-4",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-4",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-4",
+              "shape": "box",
+              "position": [
+                0,
+                1,
+                -1.5
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1,
+                    -1.5
+                  ],
+                  "to": [
+                    2.5,
+                    2,
+                    -1.5
+                  ],
+                  "start": 0.2,
+                  "end": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-4"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        77,
+        93
+      ]
+    },
+    {
+      "start": 16.0,
+      "duration": 3.2,
+      "narration": "A stranger offers help, then repeats the exact sentence Nova said before the disaster began.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "jump"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "lowAngle",
+      "environment": "story",
+      "cameraPosition": [
+        4,
+        7.7,
+        20
+      ],
+      "cameraTarget": [
+        0,
+        3,
+        -1
+      ],
+      "fov": 50,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-5",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-5",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-5",
+              "shape": "sign",
+              "text": "POWER CORE",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-5",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-5",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-5",
+              "shape": "box",
+              "position": [
+                1.5,
+                2.3,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-5"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        93,
+        108
+      ]
+    },
+    {
+      "start": 19.2,
+      "duration": 3.2,
+      "narration": "Nova and Rook turn the rule against itself by choosing the one action it cannot predict.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "cameraPosition": [
+        1,
+        5.5,
+        16
+      ],
+      "cameraTarget": [
+        0,
+        2,
+        -1
+      ],
+      "fov": 44,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-6",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-6",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-6",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-6",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-6",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-6",
+              "shape": "box",
+              "position": [
+                0,
+                1,
+                -1.5
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1,
+                    -1.5
+                  ],
+                  "to": [
+                    2.5,
+                    2,
+                    -1.5
+                  ],
+                  "start": 0.2,
+                  "end": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-6"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        108,
+        124
+      ]
+    },
+    {
+      "start": 22.4,
+      "duration": 3.2,
+      "narration": "The first attempt fails, and the power core cracks open to reveal a second countdown.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "cameraPosition": [
+        -2,
+        6.6,
+        20
+      ],
+      "cameraTarget": [
+        0,
+        3,
+        -1
+      ],
+      "fov": 47,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-7",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-7",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-7",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-7",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-7",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-7",
+              "shape": "box",
+              "position": [
+                1.5,
+                2.3,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.4,
+                    2.4,
+                    2.4
+                  ],
+                  "start": 0.2,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-7"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        124,
+        139
+      ]
+    },
+    {
+      "start": 25.6,
+      "duration": 3.2,
+      "narration": "They make the impossible choice together while the town watches from every window.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "cameraPosition": [
+        -5,
+        7.7,
+        16
+      ],
+      "cameraTarget": [
+        0,
+        2,
+        -1
+      ],
+      "fov": 50,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-8",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-8",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-8",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-8",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-8",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-8",
+              "shape": "box",
+              "position": [
+                1.5,
+                2.3,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-8"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        139,
+        152
+      ]
+    },
+    {
+      "start": 28.8,
+      "duration": 3.2,
+      "narration": "For one breath the rule breaks, then something older steps through the opening.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "cameraPosition": [
+        4,
+        5.5,
+        20
+      ],
+      "cameraTarget": [
+        0,
+        3,
+        -1
+      ],
+      "fov": 44,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-9",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-9",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-9",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-9",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-9",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-9",
+              "shape": "box",
+              "position": [
+                0,
+                1,
+                -1.5
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1,
+                    -1.5
+                  ],
+                  "to": [
+                    2.5,
+                    2,
+                    -1.5
+                  ],
+                  "start": 0.2,
+                  "end": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-9"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        152,
+        165
+      ]
+    },
+    {
+      "start": 32.0,
+      "duration": 3.2,
+      "narration": "Rook grabs Nova before the new threat can finish the sentence written in the street.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "overhead",
+      "environment": "story",
+      "cameraPosition": [
+        1,
+        6.6,
+        16
+      ],
+      "cameraTarget": [
+        0,
+        2,
+        -1
+      ],
+      "fov": 47,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-10",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-10",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-10",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-10",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-10",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-10",
+              "shape": "box",
+              "position": [
+                1.5,
+                2.3,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.4,
+                    2.4,
+                    2.4
+                  ],
+                  "start": 0.2,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-10"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        165,
+        180
+      ]
+    },
+    {
+      "start": 35.2,
+      "duration": 3.2,
+      "narration": "The street survives, but the final sign says the next victim has already been chosen.",
+      "shot_intent": "Visible power core action causes the narrated consequence in the same frame.",
+      "actors": [
+        {
+          "id": "Nova",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "spin"
+        },
+        {
+          "id": "Rook",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.3,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "cameraPosition": [
+        -2,
+        7.7,
+        20
+      ],
+      "cameraTarget": [
+        0,
+        3,
+        -1
+      ],
+      "fov": 50,
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "powers-ground-11",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b8c7d5"
+            },
+            {
+              "id": "powers-back-11",
+              "shape": "box",
+              "position": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": [
+                15,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "powers-sign-11",
+              "shape": "sign",
+              "text": "THE POWER THAT AGES THE TOWN",
+              "subtext": "",
+              "position": [
+                0,
+                6.7,
+                -3
+              ],
+              "size": [
+                7,
+                1.2,
+                0.1
+              ]
+            },
+            {
+              "id": "powers-action-11",
+              "shape": "box",
+              "position": [
+                0,
+                1.0,
+                -1.5
+              ],
+              "size": [
+                2.2,
+                2.0,
+                0.7
+              ],
+              "color": "#ef4444"
+            },
+            {
+              "id": "powers-spark-a-11",
+              "shape": "box",
+              "position": [
+                -1.5,
+                2.1,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.4,
+                0.18
+              ],
+              "color": "#facc15"
+            },
+            {
+              "id": "powers-spark-b-11",
+              "shape": "box",
+              "position": [
+                1.5,
+                2.3,
+                -1.4
+              ],
+              "size": [
+                0.18,
+                1.8,
+                0.18
+              ],
+              "color": "#fde047"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "powers-action-11"
+        ],
+        "expected": "Visible power core action causes the narrated consequence in the same frame."
+      },
+      "narration_words": [
+        180,
+        195
+      ]
+    }
+  ]
+}

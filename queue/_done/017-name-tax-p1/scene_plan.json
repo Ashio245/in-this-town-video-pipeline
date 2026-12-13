@@ -1,0 +1,1210 @@
+{
+  "title": "The Name That Stole a Memory | Part 1",
+  "duration": 32.0,
+  "background": "#79d8ef",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "6ed87eb54ffb2590b0ce386974cfb1b0510ba5f50d4f741d8e6e9a1c682e5fc6",
+  "scenes": [
+    {
+      "start": 0,
+      "duration": 4,
+      "narration": "In this town, every name costs one memory, and Ram is the only person who remembers.",
+      "narration_words": [
+        0,
+        16
+      ],
+      "shot_intent": "Ram touches the fountain rule plaque; its memory token visibly dims.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -1.5,
+            0,
+            1
+          ],
+          "animation": "story_inspect",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -1.05,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "pop",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "fountain-1",
+              "shape": "cylinder",
+              "position": [
+                0,
+                1,
+                0
+              ],
+              "size": [
+                2,
+                2,
+                2
+              ],
+              "color": "#62c8e8",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.15,
+                  "end": 0.75,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    2.5,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "memory-token-1",
+              "shape": "box",
+              "position": [
+                0,
+                2.3,
+                0
+              ],
+              "size": [
+                0.5,
+                0.5,
+                0.2
+              ],
+              "color": "#ffe066",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.3,
+                  "end": 0.8,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.2,
+                    0.2,
+                    0.2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "fountain-1",
+          "memory-token-1"
+        ],
+        "expected": "The fountain dims a memory token when the name rule is revealed."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 4,
+      "duration": 4,
+      "narration": "Ram tests the rule by saying Zara's name beside the fountain.",
+      "narration_words": [
+        16,
+        27
+      ],
+      "shot_intent": "Ram reaches toward Zara's name on the fountain; the name plate lights on contact.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -1.2,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.75,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.8,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.8,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "neutral",
+          "position": [
+            1.2,
+            0,
+            0.8
+          ],
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sfx": "ding",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "name-plate-2",
+              "shape": "sign",
+              "text": "ZARA",
+              "position": [
+                0,
+                1.8,
+                0
+              ],
+              "size": [
+                2,
+                0.8,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    0,
+                    1.8,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    2.3,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fountain-2",
+              "shape": "cylinder",
+              "position": [
+                0,
+                0.8,
+                0
+              ],
+              "size": [
+                1.6,
+                1.6,
+                1.6
+              ],
+              "color": "#62c8e8"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "name-plate-2",
+          "fountain-2"
+        ],
+        "expected": "The named ZARA plate rises when Ram says it beside the fountain."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 8,
+      "duration": 4,
+      "narration": "The fountain flashes, and Zara forgets why she came there.",
+      "narration_words": [
+        27,
+        37
+      ],
+      "shot_intent": "The fountain emits a flash and Zara's thought card visibly drops away.",
+      "actors": [
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "shocked",
+          "position": [
+            0.8,
+            0,
+            0.8
+          ],
+          "animation": "fall"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "fountain-3",
+              "shape": "cylinder",
+              "position": [
+                -0.8,
+                1,
+                0
+              ],
+              "size": [
+                1.8,
+                2,
+                1.8
+              ],
+              "color": "#62c8e8",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.2,
+                  "end": 0.45,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    1.5,
+                    1.5,
+                    1.5
+                  ]
+                },
+                {
+                  "channel": "scale",
+                  "start": 0.45,
+                  "end": 0.8,
+                  "from": [
+                    1.5,
+                    1.5,
+                    1.5
+                  ],
+                  "to": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "thought-card-3",
+              "shape": "sign",
+              "text": "WHY AM I HERE?",
+              "position": [
+                0.8,
+                2.5,
+                0
+              ],
+              "size": [
+                2.2,
+                0.7,
+                0.1
+              ],
+              "color": "#fff7ed",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.35,
+                  "end": 0.9,
+                  "from": [
+                    0.8,
+                    2.5,
+                    0
+                  ],
+                  "to": [
+                    0.8,
+                    0.3,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "fountain-3",
+          "thought-card-3"
+        ],
+        "expected": "The flash drops Zara's thought card to the ground."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 12,
+      "duration": 4,
+      "narration": "He writes her name on a sign, but the letters crawl into the street.",
+      "narration_words": [
+        37,
+        51
+      ],
+      "shot_intent": "Ram drags the name sign; its letter blocks travel down the pavement.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.55,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    -1.0,
+                    1.6,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    -1.0,
+                    1.6,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "name-sign-4",
+              "shape": "sign",
+              "text": "ZARA",
+              "position": [
+                -1,
+                1.6,
+                0
+              ],
+              "size": [
+                2,
+                0.8,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.25,
+                  "end": 0.8,
+                  "from": [
+                    -1,
+                    1.6,
+                    0
+                  ],
+                  "to": [
+                    1.4,
+                    0.25,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "street-letter-4",
+              "shape": "box",
+              "position": [
+                0.2,
+                0.12,
+                0
+              ],
+              "size": [
+                0.5,
+                0.15,
+                0.5
+              ],
+              "color": "#f97316",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.4,
+                  "end": 0.9,
+                  "from": [
+                    0.2,
+                    0.12,
+                    0
+                  ],
+                  "to": [
+                    2.5,
+                    0.12,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "name-sign-4",
+          "street-letter-4"
+        ],
+        "expected": "The sign and a letter visibly crawl from Ram into the street."
+      },
+      "cameraPosition": [
+        -0.14,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        -0.4,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 16,
+      "duration": 4,
+      "narration": "Then the baker says his own name, and every oven in town turns cold.",
+      "narration_words": [
+        51,
+        65
+      ],
+      "shot_intent": "A spoken-name token moves from the baker to three oven flames, extinguishing them.",
+      "actors": [
+        {
+          "id": "Baker",
+          "role": "chef",
+          "color": "#dc2626",
+          "pants": "#374151",
+          "skin": "#b77950",
+          "hair": "#171717",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    -2.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    -2.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "oven-5",
+              "shape": "box",
+              "position": [
+                -2,
+                0.8,
+                0
+              ],
+              "size": [
+                1.4,
+                1.6,
+                1.2
+              ],
+              "color": "#b45309"
+            },
+            {
+              "id": "oven-flame-5",
+              "shape": "cylinder",
+              "position": [
+                -2,
+                1.9,
+                0
+              ],
+              "size": [
+                0.4,
+                0.7,
+                0.4
+              ],
+              "color": "#fb923c",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.35,
+                  "end": 0.8,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.05,
+                    0.05,
+                    0.05
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "name-token-5",
+              "shape": "box",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                0.4,
+                0.4,
+                0.2
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.15,
+                  "end": 0.6,
+                  "from": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "to": [
+                    -2,
+                    1.9,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "oven-5",
+          "oven-flame-5",
+          "name-token-5"
+        ],
+        "expected": "The name token reaches the oven and its flame visibly extinguishes."
+      },
+      "cameraPosition": [
+        -0.35,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        -1.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 20,
+      "duration": 4,
+      "narration": "Ram grabs the sign before the last letter disappears.",
+      "narration_words": [
+        65,
+        74
+      ],
+      "shot_intent": "Ram reaches and pulls the sliding sign back from the street edge.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    1.5,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    1.5,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "sliding-sign-6",
+              "shape": "sign",
+              "text": "ZAR_",
+              "position": [
+                1.5,
+                0.7,
+                0
+              ],
+              "size": [
+                1.8,
+                0.7,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.15,
+                  "end": 0.65,
+                  "from": [
+                    1.5,
+                    0.7,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    1.4,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "last-letter-6",
+              "shape": "box",
+              "position": [
+                2.5,
+                0.2,
+                0
+              ],
+              "size": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.3,
+                  "end": 0.9,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.1,
+                    0.1,
+                    0.1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "sliding-sign-6",
+          "last-letter-6"
+        ],
+        "expected": "Ram pulls the sign back while the final letter shrinks away."
+      },
+      "cameraPosition": [
+        0.35,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        1.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 24,
+      "duration": 4,
+      "narration": "The sign bites his hand and prints a second name underneath.",
+      "narration_words": [
+        74,
+        85
+      ],
+      "shot_intent": "The sign clamps down and a second name plate drops beneath it.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_inspect",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.4,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.4,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "biting-sign-7",
+              "shape": "wedge",
+              "position": [
+                0,
+                1.4,
+                0
+              ],
+              "size": [
+                2,
+                0.7,
+                0.3
+              ],
+              "color": "#dc2626",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.2,
+                  "end": 0.55,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0.7,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-name-7",
+              "shape": "sign",
+              "text": "RAM",
+              "position": [
+                0,
+                0.5,
+                0
+              ],
+              "size": [
+                1.5,
+                0.6,
+                0.1
+              ],
+              "color": "#c084fc",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.5,
+                  "end": 0.85,
+                  "from": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0.95,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "biting-sign-7",
+          "second-name-7"
+        ],
+        "expected": "The sign clamps and prints a second name underneath."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 28,
+      "duration": 4,
+      "narration": "It is Zara's name, but the town now calls Ram Zara.",
+      "narration_words": [
+        85,
+        96
+      ],
+      "shot_intent": "The sign flips identities; Ram's name plate slides under Zara's while the town sign changes.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "fall"
+        },
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "panicked",
+          "position": [
+            1,
+            0,
+            0.8
+          ],
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "identity-sign-8",
+              "shape": "sign",
+              "text": "ZARA = RAM",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                3,
+                0.8,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0,
+                    6.28
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "town-memory-8",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                0
+              ],
+              "size": [
+                2.5,
+                0.3,
+                0.4
+              ],
+              "color": "#c084fc",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.35,
+                  "end": 0.85,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    1.8,
+                    1.8,
+                    1.8
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "identity-sign-8",
+          "town-memory-8"
+        ],
+        "expected": "The identity sign flips and expands as the town remembers Ram as Zara."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    }
+  ]
+}

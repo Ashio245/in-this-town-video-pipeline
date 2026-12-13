@@ -1,0 +1,29 @@
+{
+  "name": "vid",
+  "version": "1.0.0",
+  "description": "Self-contained local vertical blocky 3D 'In This Town' story-video pipeline",
+  "main": "scripts/render_video.js",
+  "scripts": {
+    "setup:assets": ".venv/bin/python scripts/setup_assets.py",
+    "audio": ".venv/bin/python scripts/generate_audio.py script.txt --voice en-US-GuyNeural --rate +15% --output output/voiceover.mp3 --captions output/captions.ass",
+    "render": "node scripts/render_video.js --scene scene_plan.json --audio output/voiceover.mp3 --captions output/captions.ass --output output/final_video.mp4 --inspect",
+    "daily": ".venv/bin/python scripts/daily_workflow.py",
+    "daily:publish": ".venv/bin/python scripts/daily_workflow.py --publish",
+    "test:render": "node scripts/render_video.js --scene scene_plan.example.json --audio output/test_voiceover.mp3 --captions output/test_captions.ass --output output/final_video.mp4 --duration 2 --inspect",
+    "pipeline:status": ".venv/bin/python scripts/pipeline.py status",
+    "pipeline:produce": ".venv/bin/python scripts/pipeline.py produce-queue",
+    "pipeline:publish": ".venv/bin/python scripts/pipeline.py publish-next",
+    "pipeline:login": ".venv/bin/python scripts/pipeline.py login"
+  },
+  "keywords": [
+    "blender",
+    "ffmpeg",
+    "edge-tts",
+    "vertical-video"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "latest"
+  }
+}

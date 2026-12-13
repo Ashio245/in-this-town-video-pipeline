@@ -1,0 +1,38 @@
+{
+  "title": "POV: Na Leak Yung GC Niyo (Roblox 3D)",
+  "duration": 25.194,
+  "fps": 30,
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "source_reel": "input/fb_reel_4/reel.mp4",
+  "audio_source": "source_reel",
+  "inner_box": {
+    "x": 301,
+    "y": 868,
+    "w": 764,
+    "h": 624
+  },
+  "assets": {
+    "floral_sando": "/Users/emer/Downloads/vid/output/gc_leak_roblox/assets/floral_sando.png",
+    "concrete_wall": "/Users/emer/Downloads/vid/output/gc_leak_roblox/assets/concrete_wall.png",
+    "meme_overlay": "/Users/emer/Downloads/vid/output/gc_leak_roblox/assets/meme_frame_overlay.png",
+    "face_track": "/Users/emer/Downloads/vid/output/gc_leak_roblox/face_track.json"
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "duration": 25.194,
+      "label": "s00_gc_leak_rant_continuous_selfie",
+      "source_interval": [
+        0.0,
+        25.194
+      ],
+      "source_evidence": {
+        "source_video": "input/fb_reel_4/reel.mp4",
+        "expected_action": "Continuous close-up selfie rant in concrete bedroom wearing floral sando + silver stud earring, with real-time audio lip-sync, bug-eye widenings (3.6-4.7s, 8.5-9.3s, 11.8-12.8s, 16.4s, 24.0s), angry brow furrows, natural blinks (incl. 22.0s), and head lean/bob motion inside exact 'Why you so quiet? What's on your mind? / ME:' meme frame.",
+        "review_status": "unreviewed_candidate"
+      }
+    }
+  ]
+}

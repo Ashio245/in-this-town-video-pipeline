@@ -1,0 +1,4436 @@
+{
+  "title": "The Town That Grows Your Lies | Part 1",
+  "duration": 38.4,
+  "background": "#83d9f3",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "9e0c6607e71bad013c6656d788f58c57f8149683372c1b1951d44ffee303a162",
+  "scenes": [
+    {
+      "start": 0.0,
+      "duration": 3.2,
+      "narration": "In this town, the rule is simple: curses controls every street, and Cleo is the only person who notices.",
+      "narration_words": [
+        0,
+        19
+      ],
+      "shot_intent": "In this town, the rule is simple: curses controls every street, and Cleo is the only person who notices. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "lie-notebook",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "lie-notebook-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#7ed5dd"
+                },
+                {
+                  "id": "lie-notebook-writing",
+                  "shape": "sign",
+                  "text": "LIE LEDGER",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.6,
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "In this town, the rule is simple: curses controls every street, and Cleo is the only person who notices. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 3.2,
+      "duration": 3.2,
+      "narration": "Cleo tests the rule with the town's central object, and Juno sees the first impossible consequence.",
+      "narration_words": [
+        19,
+        35
+      ],
+      "shot_intent": "Cleo tests the rule with the town's central object, and Juno sees the first impossible consequence. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "walk",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    -0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    -0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            -0.65,
+            1.65,
+            -1.55
+          ]
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "test-ticket",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "test-ticket-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#ffea9b"
+                },
+                {
+                  "id": "test-ticket-writing",
+                  "shape": "sign",
+                  "text": "HARMLESS SHORTCUT",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.5,
+                0,
+                1
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    -1.5,
+                    0,
+                    1
+                  ],
+                  "to": [
+                    0,
+                    1.2,
+                    -1.2
+                  ],
+                  "start": 0.2,
+                  "end": 0.7
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "Cleo tests the rule with the town's central object, and Juno sees the first impossible consequence. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 6.4,
+      "duration": 3.2,
+      "narration": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone.",
+      "narration_words": [
+        35,
+        51
+      ],
+      "shot_intent": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.65,
+            1.65,
+            -1.55
+          ]
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4",
+                  "tracks": [
+                    {
+                      "channel": "rotation",
+                      "from": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "to": [
+                        0,
+                        -1.2,
+                        0
+                      ],
+                      "start": 0.3,
+                      "end": 0.8
+                    }
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "scar",
+              "shape": "sign",
+              "text": "NEW SCAR",
+              "subtext": "",
+              "position": [
+                2.2,
+                3.2,
+                -2.5
+              ],
+              "size": [
+                2.2,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 9.6,
+      "duration": 3.2,
+      "narration": "They try to reverse it, but the consequence jumps from one person to the entire block.",
+      "narration_words": [
+        51,
+        67
+      ],
+      "shot_intent": "They try to reverse it, but the consequence jumps from one person to the entire block. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.65,
+            1.65,
+            -1.55
+          ]
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "block-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "block-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "block-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "block-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "block-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "block-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "block",
+              "shape": "sign",
+              "text": "WHOLE BLOCK",
+              "subtext": "",
+              "position": [
+                0,
+                5.3,
+                -3
+              ],
+              "size": [
+                3,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "They try to reverse it, but the consequence jumps from one person to the entire block. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 12.8,
+      "duration": 3.2,
+      "narration": "Then the town landmark reacts, proving the rule has been waiting for Cleo to make one mistake.",
+      "narration_words": [
+        67,
+        84
+      ],
+      "shot_intent": "Then the town landmark reacts, proving the rule has been waiting for Cleo to make one mistake. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "overhead",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "reacting-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "reacting-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "reacting-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "reacting-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "reacting-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "reacting-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "reacting-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "reacting-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "reacting-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "reacting-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "reacting-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "reacting-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -6
+              ]
+            },
+            {
+              "id": "mistake",
+              "shape": "sign",
+              "text": "WAITING FOR YOU",
+              "subtext": "",
+              "position": [
+                0,
+                5.4,
+                -3
+              ],
+              "size": [
+                3,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "Then the town landmark reacts, proving the rule has been waiting for Cleo to make one mistake. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 16.0,
+      "duration": 3.2,
+      "narration": "Juno finds a hidden instruction that promises safety but demands a terrible price.",
+      "narration_words": [
+        84,
+        97
+      ],
+      "shot_intent": "Juno finds a hidden instruction that promises safety but demands a terrible price. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "jump",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    -1.15,
+                    1.55,
+                    0.65
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    -1.15,
+                    1.55,
+                    0.65
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            -1.15,
+            1.55,
+            0.65
+          ]
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "safety-instruction",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "safety-instruction-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#ffea9b"
+                },
+                {
+                  "id": "safety-instruction-writing",
+                  "shape": "sign",
+                  "text": "SAFETY: PAY",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.5,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "terrible-price",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "terrible-price-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                1.4,
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "Juno finds a hidden instruction that promises safety but demands a terrible price. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 19.2,
+      "duration": 3.2,
+      "narration": "The pair follows it through a second place where every prop confirms the rule is real.",
+      "narration_words": [
+        97,
+        113
+      ],
+      "shot_intent": "The pair follows it through a second place where every prop confirms the rule is real. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "second-place",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "second-place-floor",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    -0.12,
+                    0
+                  ],
+                  "size": [
+                    5,
+                    0.25,
+                    4
+                  ],
+                  "color": "#d4b28b"
+                },
+                {
+                  "id": "second-place-column-2.4",
+                  "shape": "box",
+                  "position": [
+                    -2.4,
+                    2,
+                    -1.7
+                  ],
+                  "size": [
+                    0.2,
+                    4,
+                    0.2
+                  ],
+                  "color": "#7ba8d4"
+                },
+                {
+                  "id": "second-place-column2.4",
+                  "shape": "box",
+                  "position": [
+                    2.4,
+                    2,
+                    -1.7
+                  ],
+                  "size": [
+                    0.2,
+                    4,
+                    0.2
+                  ],
+                  "color": "#7ba8d4"
+                },
+                {
+                  "id": "second-place-rear",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    -1.9
+                  ],
+                  "size": [
+                    5,
+                    4,
+                    0.15
+                  ],
+                  "color": "#9ccdd8"
+                },
+                {
+                  "id": "second-place-roof",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    4.1,
+                    0
+                  ],
+                  "size": [
+                    5,
+                    0.18,
+                    4
+                  ],
+                  "color": "#e0a085"
+                },
+                {
+                  "id": "second-place-bed",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "second-place-bed-frame",
+                      "shape": "box",
+                      "position": [
+                        0,
+                        0.65,
+                        0
+                      ],
+                      "size": [
+                        2.4,
+                        0.3,
+                        3.5
+                      ],
+                      "color": "#8b5d40"
+                    },
+                    {
+                      "id": "second-place-bed-mattress",
+                      "shape": "box",
+                      "position": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "size": [
+                        2.3,
+                        0.5,
+                        3.4
+                      ],
+                      "color": "#8dc6e9"
+                    },
+                    {
+                      "id": "second-place-bed-pillow",
+                      "shape": "box",
+                      "position": [
+                        0,
+                        1.4,
+                        -1.1
+                      ],
+                      "size": [
+                        1.9,
+                        0.35,
+                        0.7
+                      ],
+                      "color": "#fff6eb"
+                    },
+                    {
+                      "id": "second-place-bed-leg(-1, -1.4)",
+                      "shape": "box",
+                      "position": [
+                        -1,
+                        0.3,
+                        -1.4
+                      ],
+                      "size": [
+                        0.22,
+                        0.6,
+                        0.22
+                      ],
+                      "color": "#704c33"
+                    },
+                    {
+                      "id": "second-place-bed-leg(-1, 1.4)",
+                      "shape": "box",
+                      "position": [
+                        -1,
+                        0.3,
+                        1.4
+                      ],
+                      "size": [
+                        0.22,
+                        0.6,
+                        0.22
+                      ],
+                      "color": "#704c33"
+                    },
+                    {
+                      "id": "second-place-bed-leg(1, -1.4)",
+                      "shape": "box",
+                      "position": [
+                        1,
+                        0.3,
+                        -1.4
+                      ],
+                      "size": [
+                        0.22,
+                        0.6,
+                        0.22
+                      ],
+                      "color": "#704c33"
+                    },
+                    {
+                      "id": "second-place-bed-leg(1, 1.4)",
+                      "shape": "box",
+                      "position": [
+                        1,
+                        0.3,
+                        1.4
+                      ],
+                      "size": [
+                        0.22,
+                        0.6,
+                        0.22
+                      ],
+                      "color": "#704c33"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ]
+            },
+            {
+              "id": "proof",
+              "shape": "sign",
+              "text": "ALL PROPS CONFIRM",
+              "subtext": "",
+              "position": [
+                0,
+                5.4,
+                -3
+              ],
+              "size": [
+                4,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "The pair follows it through a second place where every prop confirms the rule is real. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 22.4,
+      "duration": 3.2,
+      "narration": "A stranger arrives and repeats Cleo's private thought before the next object moves by itself.",
+      "narration_words": [
+        113,
+        128
+      ],
+      "shot_intent": "A stranger arrives and repeats Cleo's private thought before the next object moves by itself. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "stranger-voice",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "stranger-voice-stand",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.1,
+                    3.4,
+                    0.12
+                  ],
+                  "color": "#28384d"
+                },
+                {
+                  "id": "stranger-voice-mic",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.5,
+                    0.1
+                  ],
+                  "size": [
+                    0.55,
+                    0.3,
+                    0.6
+                  ],
+                  "color": "#172033"
+                }
+              ],
+              "position": [
+                1.8,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "thought",
+              "shape": "sign",
+              "text": "I HEARD THAT",
+              "subtext": "",
+              "position": [
+                0,
+                5.4,
+                -3
+              ],
+              "size": [
+                3,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "A stranger arrives and repeats Cleo's private thought before the next object moves by itself. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 25.6,
+      "duration": 3.2,
+      "narration": "Cleo chooses the risky solution, and the town physically rearranges around the decision.",
+      "narration_words": [
+        128,
+        141
+      ],
+      "shot_intent": "Cleo chooses the risky solution, and the town physically rearranges around the decision. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.65,
+            1.65,
+            -1.55
+          ]
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "rearranged-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rearranged-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "rearranged-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "rearranged-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "rearranged-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "rearranged-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "rearranged-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "rearranged-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "rearranged-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -2
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    3,
+                    0,
+                    -2
+                  ],
+                  "to": [
+                    -2,
+                    0,
+                    -2
+                  ],
+                  "start": 0.25,
+                  "end": 0.8
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "Cleo chooses the risky solution, and the town physically rearranges around the decision. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 28.8,
+      "duration": 3.2,
+      "narration": "The crowd escapes, but the central object keeps counting down after the street goes quiet.",
+      "narration_words": [
+        141,
+        156
+      ],
+      "shot_intent": "The crowd escapes, but the central object keeps counting down after the street goes quiet. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "countdown",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "countdown-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#ffea9b"
+                },
+                {
+                  "id": "countdown-writing",
+                  "shape": "sign",
+                  "text": "COUNTING DOWN",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.6,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "count",
+              "shape": "sign",
+              "text": "NEXT QUESTION",
+              "subtext": "",
+              "position": [
+                1.6,
+                4.8,
+                -3
+              ],
+              "size": [
+                3,
+                0.7,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "The crowd escapes, but the central object keeps counting down after the street goes quiet. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 32.0,
+      "duration": 3.2,
+      "narration": "Juno admits the first test was deliberate and points toward the place nobody enters.",
+      "narration_words": [
+        156,
+        170
+      ],
+      "shot_intent": "Juno admits the first test was deliberate and points toward the place nobody enters. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    -1.15,
+                    1.55,
+                    0.65
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    -1.15,
+                    1.55,
+                    0.65
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            -1.15,
+            1.55,
+            0.65
+          ]
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "deliberate-test",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "deliberate-test-sheet",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    1.9,
+                    1.4,
+                    0.07
+                  ],
+                  "color": "#ffea9b"
+                },
+                {
+                  "id": "deliberate-test-writing",
+                  "shape": "sign",
+                  "text": "I TESTED IT",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0,
+                    0.05
+                  ],
+                  "size": [
+                    1.8,
+                    1.2,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                -1.5,
+                0,
+                1
+              ]
+            },
+            {
+              "id": "forbidden-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "forbidden-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "forbidden-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "forbidden-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "forbidden-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "forbidden-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "forbidden-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "forbidden-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "forbidden-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.3,
+                0,
+                -3
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "Juno admits the first test was deliberate and points toward the place nobody enters. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    },
+    {
+      "start": 35.2,
+      "duration": 3.2,
+      "narration": "Cleo opens it, and something wakes up just before the town can answer.",
+      "narration_words": [
+        170,
+        183
+      ],
+      "shot_intent": "Cleo opens it, and something wakes up just before the town can answer. Physical action and consequence are staged by interview-door.",
+      "actors": [
+        {
+          "id": "Cleo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "spin",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.18,
+                  [
+                    0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.65,
+                    1.65,
+                    -1.55
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.65,
+            1.65,
+            -1.55
+          ]
+        },
+        {
+          "id": "Juno",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#c9d9b5"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#a7cbd9"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "interview-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "interview-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "interview-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "interview-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "interview-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "interview-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "interview-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ],
+                  "tracks": [
+                    {
+                      "channel": "rotation",
+                      "from": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "to": [
+                        0,
+                        -1.35,
+                        0
+                      ],
+                      "start": 0.35,
+                      "end": 0.85
+                    }
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "rule-sign",
+              "shape": "sign",
+              "text": "EVERY LIE LEAVES A SCAR",
+              "subtext": "",
+              "position": [
+                0,
+                6.4,
+                -3
+              ],
+              "size": [
+                6,
+                0.9,
+                0.1
+              ]
+            },
+            {
+              "id": "wake",
+              "shape": "sign",
+              "text": "SOMETHING WAKES",
+              "subtext": "",
+              "position": [
+                0,
+                5.5,
+                -3
+              ],
+              "size": [
+                3.5,
+                0.8,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "interview-door"
+        ],
+        "expected": "Cleo opens it, and something wakes up just before the town can answer. Physical action and consequence are staged by interview-door. Visible object interview-door changes state or causes the consequence."
+      }
+    }
+  ],
+  "lazyScenes": true
+}

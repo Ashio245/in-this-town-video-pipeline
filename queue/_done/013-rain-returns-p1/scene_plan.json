@@ -1,0 +1,6306 @@
+{
+  "title": "The Monster That Charged Rent | Part 1",
+  "duration": 38.4,
+  "background": "#83d9f3",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "61ca9093850f892de852d65073b17e663ba384aa2f50a376b12fc718fc7518ca",
+  "scenes": [
+    {
+      "start": 0.0,
+      "duration": 3.2,
+      "narration": "In this town, the rule is simple: monsters controls every street, and Sable is the only person who notices.",
+      "narration_words": [
+        0,
+        19
+      ],
+      "shot_intent": "In this town, the rule is simple: monsters controls every street, and Sable is the only person who notices. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "memory-jar-0",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-0-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-0-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ]
+            },
+            {
+              "id": "claw-0",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e"
+            },
+            {
+              "id": "rent-bed-0",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-0-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-0-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-0-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-0-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-0-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-0-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-0-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-0",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-0",
+          "claw-0",
+          "rent-bed-0",
+          "monster-sign-0"
+        ],
+        "expected": "In this town, the rule is simple: monsters controls every street, and Sable is the only person who notices. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        1.0,
+        6.8,
+        18.5
+      ],
+      "cameraTarget": [
+        0,
+        2.2,
+        -0.7
+      ],
+      "fov": 45
+    },
+    {
+      "start": 3.2,
+      "duration": 3.2,
+      "narration": "Sable tests the rule with the town's central object, and Oren sees the first impossible consequence.",
+      "narration_words": [
+        19,
+        35
+      ],
+      "shot_intent": "Sable tests the rule with the town's central object, and Oren sees the first impossible consequence. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -0.20000000000000007,
+            0,
+            1.4
+          ],
+          "rotation": 0,
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.12,
+                  [
+                    0.7,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  0.42,
+                  [
+                    0.7,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.7,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.7,
+                    1.9,
+                    0.7
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.7,
+            1.9,
+            0.7
+          ]
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "memory-jar-1",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-1-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-1-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    2.0,
+                    0.6
+                  ],
+                  "to": [
+                    2.2,
+                    2.0,
+                    0.6
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "claw-1",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e"
+            },
+            {
+              "id": "rent-bed-1",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-1-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-1-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-1-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-1-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-1-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-1-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-1-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-1",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-1",
+          "claw-1",
+          "rent-bed-1",
+          "monster-sign-1"
+        ],
+        "expected": "Sable tests the rule with the town's central object, and Oren sees the first impossible consequence. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        0.8,
+        5.8,
+        16.5
+      ],
+      "cameraTarget": [
+        0,
+        2.0,
+        -0.4
+      ],
+      "fov": 45
+    },
+    {
+      "start": 6.4,
+      "duration": 3.2,
+      "narration": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone.",
+      "narration_words": [
+        35,
+        51
+      ],
+      "shot_intent": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -0.4,
+            0,
+            -0.5
+          ],
+          "rotation": 0,
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.12,
+                  [
+                    0.5,
+                    1.7,
+                    -1.2
+                  ]
+                ],
+                [
+                  0.42,
+                  [
+                    0.5,
+                    1.7,
+                    -1.2
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.5,
+                    1.7,
+                    -1.2
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.5,
+                    1.7,
+                    -1.2
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.5,
+            1.7,
+            -1.2
+          ]
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "memory-jar-2",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-2-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-2-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ]
+            },
+            {
+              "id": "claw-2",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    2.0,
+                    1.2,
+                    -1.3
+                  ],
+                  "to": [
+                    0,
+                    1.2,
+                    -1.3
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "rent-bed-2",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-2-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-2-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-2-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-2-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-2-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-2-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-2-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-2",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-2",
+          "claw-2",
+          "rent-bed-2",
+          "monster-sign-2"
+        ],
+        "expected": "A harmless shortcut becomes the first disaster when the object changes state in front of everyone. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        0.8,
+        5.8,
+        16.5
+      ],
+      "cameraTarget": [
+        0,
+        2.0,
+        -0.4
+      ],
+      "fov": 45
+    },
+    {
+      "start": 9.6,
+      "duration": 3.2,
+      "narration": "They try to reverse it, but the consequence jumps from one person to the entire block.",
+      "narration_words": [
+        51,
+        67
+      ],
+      "shot_intent": "They try to reverse it, but the consequence jumps from one person to the entire block. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            -1.9,
+            0,
+            -0.40000000000000013
+          ],
+          "rotation": 0,
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.12,
+                  [
+                    -1.0,
+                    1.5,
+                    -1.1
+                  ]
+                ],
+                [
+                  0.42,
+                  [
+                    -1.0,
+                    1.5,
+                    -1.1
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    -1.0,
+                    1.5,
+                    -1.1
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    -1.0,
+                    1.5,
+                    -1.1
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            -1.0,
+            1.5,
+            -1.1
+          ]
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "lowAngle",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "memory-jar-3",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-3-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-3-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ]
+            },
+            {
+              "id": "claw-3",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e"
+            },
+            {
+              "id": "rent-bed-3",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-3-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-3-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-3-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-3-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-3-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-3-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-3-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ],
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.001,
+                    0.001,
+                    0.001
+                  ],
+                  "start": 0.25,
+                  "end": 0.7
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "monster-sign-3",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-3",
+          "claw-3",
+          "rent-bed-3",
+          "monster-sign-3"
+        ],
+        "expected": "They try to reverse it, but the consequence jumps from one person to the entire block. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        0.8,
+        5.8,
+        16.5
+      ],
+      "cameraTarget": [
+        0,
+        2.0,
+        -0.4
+      ],
+      "fov": 45
+    },
+    {
+      "start": 12.8,
+      "duration": 3.2,
+      "narration": "Then the town landmark reacts, proving the rule has been waiting for Sable to make one mistake.",
+      "narration_words": [
+        67,
+        84
+      ],
+      "shot_intent": "Then the town landmark reacts, proving the rule has been waiting for Sable to make one mistake. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "overhead",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "memory-jar-4",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-4-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-4-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    2.0,
+                    0.6
+                  ],
+                  "to": [
+                    2.2,
+                    2.0,
+                    0.6
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "claw-4",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e"
+            },
+            {
+              "id": "rent-bed-4",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-4-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-4-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-4-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-4-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-4-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-4-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-4-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-4",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-4",
+          "claw-4",
+          "rent-bed-4",
+          "monster-sign-4"
+        ],
+        "expected": "Then the town landmark reacts, proving the rule has been waiting for Sable to make one mistake. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        1.0,
+        6.8,
+        18.5
+      ],
+      "cameraTarget": [
+        0,
+        2.2,
+        -0.7
+      ],
+      "fov": 45
+    },
+    {
+      "start": 16.0,
+      "duration": 3.2,
+      "narration": "Oren finds a hidden instruction that promises safety but demands a terrible price.",
+      "narration_words": [
+        84,
+        97
+      ],
+      "shot_intent": "Oren finds a hidden instruction that promises safety but demands a terrible price. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -0.20000000000000007,
+            0,
+            1.4
+          ],
+          "rotation": 0,
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.12,
+                  [
+                    0.7,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  0.42,
+                  [
+                    0.7,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.7,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.7,
+                    1.9,
+                    0.7
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.7,
+            1.9,
+            0.7
+          ]
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "memory-jar-5",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-5-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-5-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ]
+            },
+            {
+              "id": "claw-5",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    2.0,
+                    1.2,
+                    -1.3
+                  ],
+                  "to": [
+                    0,
+                    1.2,
+                    -1.3
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "rent-bed-5",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-5-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-5-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-5-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-5-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-5-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-5-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-5-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-5",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-5",
+          "claw-5",
+          "rent-bed-5",
+          "monster-sign-5"
+        ],
+        "expected": "Oren finds a hidden instruction that promises safety but demands a terrible price. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        0.8,
+        5.8,
+        16.5
+      ],
+      "cameraTarget": [
+        0,
+        2.0,
+        -0.4
+      ],
+      "fov": 45
+    },
+    {
+      "start": 19.2,
+      "duration": 3.2,
+      "narration": "The pair follows it through a second place where every prop confirms the rule is real.",
+      "narration_words": [
+        97,
+        113
+      ],
+      "shot_intent": "The pair follows it through a second place where every prop confirms the rule is real. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "memory-jar-6",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-6-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-6-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ]
+            },
+            {
+              "id": "claw-6",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e"
+            },
+            {
+              "id": "rent-bed-6",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-6-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-6-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-6-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-6-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-6-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-6-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-6-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ],
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.001,
+                    0.001,
+                    0.001
+                  ],
+                  "start": 0.25,
+                  "end": 0.7
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "monster-sign-6",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-6",
+          "claw-6",
+          "rent-bed-6",
+          "monster-sign-6"
+        ],
+        "expected": "The pair follows it through a second place where every prop confirms the rule is real. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        1.0,
+        6.8,
+        18.5
+      ],
+      "cameraTarget": [
+        0,
+        2.2,
+        -0.7
+      ],
+      "fov": 45
+    },
+    {
+      "start": 22.4,
+      "duration": 3.2,
+      "narration": "A stranger arrives and repeats Sable's private thought before the next object moves by itself.",
+      "narration_words": [
+        113,
+        128
+      ],
+      "shot_intent": "A stranger arrives and repeats Sable's private thought before the next object moves by itself. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            -0.4,
+            0,
+            -0.5
+          ],
+          "rotation": 0,
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.12,
+                  [
+                    0.5,
+                    1.7,
+                    -1.2
+                  ]
+                ],
+                [
+                  0.42,
+                  [
+                    0.5,
+                    1.7,
+                    -1.2
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.5,
+                    1.7,
+                    -1.2
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.5,
+                    1.7,
+                    -1.2
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.5,
+            1.7,
+            -1.2
+          ]
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "memory-jar-7",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-7-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-7-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    2.0,
+                    0.6
+                  ],
+                  "to": [
+                    2.2,
+                    2.0,
+                    0.6
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "claw-7",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e"
+            },
+            {
+              "id": "rent-bed-7",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-7-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-7-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-7-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-7-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-7-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-7-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-7-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-7",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-7",
+          "claw-7",
+          "rent-bed-7",
+          "monster-sign-7"
+        ],
+        "expected": "A stranger arrives and repeats Sable's private thought before the next object moves by itself. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        0.8,
+        5.8,
+        16.5
+      ],
+      "cameraTarget": [
+        0,
+        2.0,
+        -0.4
+      ],
+      "fov": 45
+    },
+    {
+      "start": 25.6,
+      "duration": 3.2,
+      "narration": "Sable chooses the risky solution, and the town physically rearranges around the decision.",
+      "narration_words": [
+        128,
+        141
+      ],
+      "shot_intent": "Sable chooses the risky solution, and the town physically rearranges around the decision. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -0.4,
+            0,
+            1.4
+          ],
+          "rotation": 0,
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.12,
+                  [
+                    0.5,
+                    1.8,
+                    0.7
+                  ]
+                ],
+                [
+                  0.42,
+                  [
+                    0.5,
+                    1.8,
+                    0.7
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.5,
+                    1.8,
+                    0.7
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.5,
+                    1.8,
+                    0.7
+                  ]
+                ]
+              ]
+            },
+            "left": [
+              0.5,
+              1.8,
+              0.7
+            ]
+          },
+          "gaze_target": [
+            0.5,
+            1.8,
+            0.7
+          ]
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "memory-jar-8",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-8-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-8-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ]
+            },
+            {
+              "id": "claw-8",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    2.0,
+                    1.2,
+                    -1.3
+                  ],
+                  "to": [
+                    0,
+                    1.2,
+                    -1.3
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "rent-bed-8",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-8-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-8-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-8-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-8-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-8-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-8-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-8-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-8",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-8",
+          "claw-8",
+          "rent-bed-8",
+          "monster-sign-8"
+        ],
+        "expected": "Sable chooses the risky solution, and the town physically rearranges around the decision. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        0.8,
+        5.8,
+        16.5
+      ],
+      "cameraTarget": [
+        0,
+        2.0,
+        -0.4
+      ],
+      "fov": 45
+    },
+    {
+      "start": 28.8,
+      "duration": 3.2,
+      "narration": "The crowd escapes, but the central object keeps counting down after the street goes quiet.",
+      "narration_words": [
+        141,
+        156
+      ],
+      "shot_intent": "The crowd escapes, but the central object keeps counting down after the street goes quiet. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "lowAngle",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "memory-jar-9",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-9-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-9-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ]
+            },
+            {
+              "id": "claw-9",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e"
+            },
+            {
+              "id": "rent-bed-9",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-9-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-9-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-9-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-9-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-9-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-9-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-9-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ],
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.001,
+                    0.001,
+                    0.001
+                  ],
+                  "start": 0.25,
+                  "end": 0.7
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "monster-sign-9",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-9",
+          "claw-9",
+          "rent-bed-9",
+          "monster-sign-9"
+        ],
+        "expected": "The crowd escapes, but the central object keeps counting down after the street goes quiet. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        1.0,
+        6.8,
+        18.5
+      ],
+      "cameraTarget": [
+        0,
+        2.2,
+        -0.7
+      ],
+      "fov": 45
+    },
+    {
+      "start": 32.0,
+      "duration": 3.2,
+      "narration": "Oren admits the first test was deliberate and points toward the place nobody enters.",
+      "narration_words": [
+        156,
+        170
+      ],
+      "shot_intent": "Oren admits the first test was deliberate and points toward the place nobody enters. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -0.4,
+            0,
+            1.4
+          ],
+          "rotation": 0,
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.12,
+                  [
+                    0.5,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  0.42,
+                  [
+                    0.5,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.5,
+                    1.9,
+                    0.7
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.5,
+                    1.9,
+                    0.7
+                  ]
+                ]
+              ]
+            }
+          },
+          "gaze_target": [
+            0.5,
+            1.9,
+            0.7
+          ]
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "memory-jar-10",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-10-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-10-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    2.0,
+                    0.6
+                  ],
+                  "to": [
+                    2.2,
+                    2.0,
+                    0.6
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "claw-10",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e"
+            },
+            {
+              "id": "rent-bed-10",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-10-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-10-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-10-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-10-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-10-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-10-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-10-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-10",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-10",
+          "claw-10",
+          "rent-bed-10",
+          "monster-sign-10"
+        ],
+        "expected": "Oren admits the first test was deliberate and points toward the place nobody enters. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        0.8,
+        5.8,
+        16.5
+      ],
+      "cameraTarget": [
+        0,
+        2.0,
+        -0.4
+      ],
+      "fov": 45
+    },
+    {
+      "start": 35.2,
+      "duration": 3.2,
+      "narration": "Sable opens it, and something wakes up just before the town can answer.",
+      "narration_words": [
+        170,
+        183
+      ],
+      "shot_intent": "Sable opens it, and something wakes up just before the town can answer. Actor physically contacts the named prop and the tracked consequence remains visible.",
+      "actors": [
+        {
+          "id": "Sable",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -0.4,
+            0,
+            1.4
+          ],
+          "rotation": 0,
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.12,
+                  [
+                    0.5,
+                    1.8,
+                    0.7
+                  ]
+                ],
+                [
+                  0.42,
+                  [
+                    0.5,
+                    1.8,
+                    0.7
+                  ]
+                ],
+                [
+                  0.72,
+                  [
+                    0.5,
+                    1.8,
+                    0.7
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.5,
+                    1.8,
+                    0.7
+                  ]
+                ]
+              ]
+            },
+            "left": [
+              0.5,
+              1.8,
+              0.7
+            ]
+          },
+          "gaze_target": [
+            0.5,
+            1.8,
+            0.7
+          ]
+        },
+        {
+          "id": "Oren",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b2c8d6"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "memory-jar-11",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "memory-jar-11-tin",
+                  "shape": "cylinder",
+                  "size": [
+                    0.65,
+                    1,
+                    0.65
+                  ],
+                  "position": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "color": "#8b9de7"
+                },
+                {
+                  "id": "memory-jar-11-hours",
+                  "shape": "sign",
+                  "text": "+1 HOUR",
+                  "subtext": "",
+                  "position": [
+                    0,
+                    0.5,
+                    0.34
+                  ],
+                  "size": [
+                    0.6,
+                    0.5,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                2.0,
+                0.6
+              ]
+            },
+            {
+              "id": "claw-11",
+              "shape": "box",
+              "position": [
+                2.0,
+                1.2,
+                -1.3
+              ],
+              "size": [
+                0.35,
+                2.8,
+                0.25
+              ],
+              "color": "#0f766e",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    2.0,
+                    1.2,
+                    -1.3
+                  ],
+                  "to": [
+                    0,
+                    1.2,
+                    -1.3
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "rent-bed-11",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "rent-bed-11-frame",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.65,
+                    0
+                  ],
+                  "size": [
+                    2.4,
+                    0.3,
+                    3.5
+                  ],
+                  "color": "#8b5d40"
+                },
+                {
+                  "id": "rent-bed-11-mattress",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "size": [
+                    2.3,
+                    0.5,
+                    3.4
+                  ],
+                  "color": "#8dc6e9"
+                },
+                {
+                  "id": "rent-bed-11-pillow",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.4,
+                    -1.1
+                  ],
+                  "size": [
+                    1.9,
+                    0.35,
+                    0.7
+                  ],
+                  "color": "#fff6eb"
+                },
+                {
+                  "id": "rent-bed-11-leg(-1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-11-leg(-1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    -1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-11-leg(1, -1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    -1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                },
+                {
+                  "id": "rent-bed-11-leg(1, 1.4)",
+                  "shape": "box",
+                  "position": [
+                    1,
+                    0.3,
+                    1.4
+                  ],
+                  "size": [
+                    0.22,
+                    0.6,
+                    0.22
+                  ],
+                  "color": "#704c33"
+                }
+              ],
+              "position": [
+                -2.0,
+                0,
+                -1.2
+              ]
+            },
+            {
+              "id": "monster-sign-11",
+              "shape": "sign",
+              "text": "RENT: ONE MEMORY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "repaired_pending_render_review",
+        "objects": [
+          "memory-jar-11",
+          "claw-11",
+          "rent-bed-11",
+          "monster-sign-11"
+        ],
+        "expected": "Sable opens it, and something wakes up just before the town can answer. Visible actor contact and a tracked prop consequence are both required."
+      },
+      "cameraPosition": [
+        0.8,
+        5.8,
+        16.5
+      ],
+      "cameraTarget": [
+        0,
+        2.0,
+        -0.4
+      ],
+      "fov": 45
+    }
+  ],
+  "lazyScenes": true
+}

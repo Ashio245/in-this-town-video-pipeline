@@ -1,0 +1,25 @@
+{
+  "hook": "THE GODS ANSWER LITERALLY",
+  "voice": "en-US-GuyNeural",
+  "rate": "+15%",
+  "part": 2,
+  "total_parts": 2,
+  "arc_id": "gods",
+  "episode_id": "008-sleep-loan-p2",
+  "question": "Which town rule should they face next?",
+  "slot": "06:00",
+  "timezone": "Asia/Manila",
+  "ending": "payoff_loop",
+  "previous_episode": "007-sleep-loan-p1",
+  "next_episode": null,
+  "platforms": {
+    "youtube": {
+      "title": "The Gods Heard Everything | Part 2",
+      "description": "In this town, gods controls every street, but Ivo and Mara have already triggered its final consequence. The danger arrives physically, while the central object starts counting down in plain sight.\n\nPart 2 of 2. Which town rule should they face next?\n\n#InThisTown #3DAnimation #BlockClip#shorts"
+    },
+    "facebook": {
+      "title": "The Gods Heard Everything | Part 2",
+      "description": "In this town, gods controls every street, but Ivo and Mara have already triggered its final consequence. The danger arrives physically, while the central object starts counting down in plain sight.\n\nPart 2 of 2. Which town rule should they face next?\n\n#InThisTown #3DAnimation #BlockClip#Reels"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "hook": "TOMORROW ARRIVED FIRST",
+  "voice": "en-US-GuyNeural",
+  "rate": "+15%",
+  "part": 2,
+  "total_parts": 2,
+  "arc_id": "time",
+  "episode_id": "016-robot-rehearsal-p2",
+  "question": "Which town rule should they face next?",
+  "slot": "06:00",
+  "timezone": "Asia/Manila",
+  "ending": "payoff_loop",
+  "previous_episode": "015-robot-rehearsal-p1",
+  "next_episode": null,
+  "platforms": {
+    "youtube": {
+      "title": "The Day That Ran Backward | Part 2",
+      "description": "In this town, time controls every street, but Tess and Bram have already triggered its final consequence. The danger arrives physically, while the central object starts counting down in plain sight.\n\nPart 2 of 2. Which town rule should they face next?\n\n#InThisTown #3DAnimation #BlockClip#shorts"
+    },
+    "facebook": {
+      "title": "The Day That Ran Backward | Part 2",
+      "description": "In this town, time controls every street, but Tess and Bram have already triggered its final consequence. The danger arrives physically, while the central object starts counting down in plain sight.\n\nPart 2 of 2. Which town rule should they face next?\n\n#InThisTown #3DAnimation #BlockClip#Reels"
+    }
+  }
+}

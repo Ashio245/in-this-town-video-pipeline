@@ -1,0 +1,25 @@
+{
+  "hook": "MONSTERS COLLECT MEMORIES",
+  "voice": "en-US-GuyNeural",
+  "rate": "+15%",
+  "part": 1,
+  "total_parts": 2,
+  "arc_id": "monsters",
+  "episode_id": "013-rain-returns-p1",
+  "question": "What will they do next? Part 2 at 6 AM.",
+  "slot": "00:30",
+  "timezone": "Asia/Manila",
+  "ending": "cliffhanger",
+  "previous_episode": null,
+  "next_episode": "014-rain-returns-p2",
+  "platforms": {
+    "youtube": {
+      "title": "The Monster That Charged Rent | Part 1",
+      "description": "In this town, the rule is simple: monsters controls every street, and Sable is the only person who notices. Sable tests the rule with the town's central object, and Oren sees the first impossible consequence.\n\nPart 1 of 2. What will they do next? Part 2 at 6 AM.\n\n#InThisTown #3DAnimation #BlockClip#shorts"
+    },
+    "facebook": {
+      "title": "The Monster That Charged Rent | Part 1",
+      "description": "In this town, the rule is simple: monsters controls every street, and Sable is the only person who notices. Sable tests the rule with the town's central object, and Oren sees the first impossible consequence.\n\nPart 1 of 2. What will they do next? Part 2 at 6 AM.\n\n#InThisTown #3DAnimation #BlockClip#Reels"
+    }
+  }
+}

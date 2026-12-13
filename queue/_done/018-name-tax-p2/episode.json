@@ -1,0 +1,18 @@
+{
+  "episode_id": "018-name-tax-p2",
+  "arc_id": "name-tax",
+  "part": 2,
+  "total_parts": 2,
+  "previous_episode": "017-name-tax-p1",
+  "next_episode": null,
+  "slot": "06:00",
+  "timezone": "Asia/Manila",
+  "hook": "THE TOWN REMEMBERS THE WRONG PERSON",
+  "voice": "en-US-GuyNeural",
+  "rate": "+15%",
+  "question": "Which town rule should they face next?",
+  "platforms": {
+    "youtube": {"title": "The Name That Stole a Memory | Part 2", "description": "Zara pulls the cursed sign free, but every recovered memory changes who the town remembers. Ram finds the real price of a name. Part 2 of 2. Which town rule should they face next?\n\n#InThisTown #3DAnimation #BlockClip #shorts"},
+    "facebook": {"title": "The Name That Stole a Memory | Part 2", "description": "Zara pulls the cursed sign free, but every recovered memory changes who the town remembers. Ram finds the real price of a name. Part 2 of 2. Which town rule should they face next?\n\n#InThisTown #3DAnimation #BlockClip #Reels"}
+  }
+}

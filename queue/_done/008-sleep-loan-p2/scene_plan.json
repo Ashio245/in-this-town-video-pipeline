@@ -1,0 +1,4369 @@
+{
+  "title": "The Gods Heard Everything | Part 2",
+  "duration": 38.4,
+  "background": "#83d9f3",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "c9c9e9dd1f1d18fb8f15ba59091d087d008ee4c0bad7c740c52e7488f995924e",
+  "scenes": [
+    {
+      "start": 0.0,
+      "duration": 3.2,
+      "narration": "In this town, gods controls every street, but Ivo and Mara have already triggered its final consequence.",
+      "narration_words": [
+        0,
+        17
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "altar-0",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-0",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-0-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ]
+            },
+            {
+              "id": "halo-0",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe"
+            },
+            {
+              "id": "god-sign-0",
+              "shape": "sign",
+              "text": "ALTAR OF LITERAL ANSWERS",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-0",
+          "prayer-coin-0",
+          "halo-0",
+          "god-sign-0"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 3.2,
+      "duration": 3.2,
+      "narration": "The danger arrives physically, while the central object starts counting down in plain sight.",
+      "narration_words": [
+        17,
+        31
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "walk"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "altar-1",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-1",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-1-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1.5,
+                    0.8
+                  ],
+                  "to": [
+                    2.2,
+                    2.4,
+                    -1.0
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "halo-1",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe"
+            },
+            {
+              "id": "god-sign-1",
+              "shape": "sign",
+              "text": "PRAY CAREFULLY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-1",
+          "prayer-coin-1",
+          "halo-1",
+          "god-sign-1"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 6.4,
+      "duration": 3.2,
+      "narration": "Mara grabs the old evidence, and the town makes the original mistake twice as large.",
+      "narration_words": [
+        31,
+        46
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "altar-2",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-2",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-2-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ]
+            },
+            {
+              "id": "halo-2",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.5,
+                    2.5,
+                    2.5
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "god-sign-2",
+              "shape": "sign",
+              "text": "PRAY CAREFULLY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-2",
+          "prayer-coin-2",
+          "halo-2",
+          "god-sign-2"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 9.6,
+      "duration": 3.2,
+      "narration": "Ivo sacrifices the obvious escape, but the rule takes something much more personal instead.",
+      "narration_words": [
+        46,
+        60
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "lowAngle",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "altar-3",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-3",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-3-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ]
+            },
+            {
+              "id": "halo-3",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe"
+            },
+            {
+              "id": "god-sign-3",
+              "shape": "sign",
+              "text": "ALTAR OF LITERAL ANSWERS",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-3",
+          "prayer-coin-3",
+          "halo-3",
+          "god-sign-3"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 12.8,
+      "duration": 3.2,
+      "narration": "They follow a hidden mark into the landmark and find proof the town planned this years ago.",
+      "narration_words": [
+        60,
+        77
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "overhead",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "altar-4",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-4",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-4-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1.5,
+                    0.8
+                  ],
+                  "to": [
+                    2.2,
+                    2.4,
+                    -1.0
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "halo-4",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe"
+            },
+            {
+              "id": "god-sign-4",
+              "shape": "sign",
+              "text": "PRAY CAREFULLY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-4",
+          "prayer-coin-4",
+          "halo-4",
+          "god-sign-4"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 16.0,
+      "duration": 3.2,
+      "narration": "A stranger offers help, then repeats the exact sentence Ivo said before the disaster began.",
+      "narration_words": [
+        77,
+        92
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "jump"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "altar-5",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-5",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-5-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ]
+            },
+            {
+              "id": "halo-5",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.5,
+                    2.5,
+                    2.5
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "god-sign-5",
+              "shape": "sign",
+              "text": "PRAY CAREFULLY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-5",
+          "prayer-coin-5",
+          "halo-5",
+          "god-sign-5"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 19.2,
+      "duration": 3.2,
+      "narration": "Ivo and Mara turn the rule against itself by choosing the one action it cannot predict.",
+      "narration_words": [
+        92,
+        108
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "altar-6",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-6",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-6-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ]
+            },
+            {
+              "id": "halo-6",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe"
+            },
+            {
+              "id": "god-sign-6",
+              "shape": "sign",
+              "text": "ALTAR OF LITERAL ANSWERS",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-6",
+          "prayer-coin-6",
+          "halo-6",
+          "god-sign-6"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 22.4,
+      "duration": 3.2,
+      "narration": "The first attempt fails, and the central object cracks open to reveal a second countdown.",
+      "narration_words": [
+        108,
+        123
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "altar-7",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-7",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-7-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1.5,
+                    0.8
+                  ],
+                  "to": [
+                    2.2,
+                    2.4,
+                    -1.0
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "halo-7",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe"
+            },
+            {
+              "id": "god-sign-7",
+              "shape": "sign",
+              "text": "PRAY CAREFULLY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-7",
+          "prayer-coin-7",
+          "halo-7",
+          "god-sign-7"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 25.6,
+      "duration": 3.2,
+      "narration": "They make the impossible choice together while every window in town turns toward them.",
+      "narration_words": [
+        123,
+        137
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "run"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-town",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-town-base",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "size": [
+                    7,
+                    0.2,
+                    5
+                  ],
+                  "color": "#71c9aa"
+                },
+                {
+                  "id": "landmark-town-building0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.2,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window0",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.3,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.7,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    3,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window1",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.9500000000000002,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.4,
+                    -1
+                  ],
+                  "size": [
+                    1.4,
+                    2.4,
+                    1.5
+                  ],
+                  "color": "#e7ca7f"
+                },
+                {
+                  "id": "landmark-town-window2",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.56,
+                    -0.22999999999999998
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.0,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    1.6,
+                    1.5
+                  ],
+                  "color": "#ef9b7c"
+                },
+                {
+                  "id": "landmark-town-window3",
+                  "shape": "box",
+                  "position": [
+                    -2,
+                    1.04,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                },
+                {
+                  "id": "landmark-town-building4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.2,
+                    1
+                  ],
+                  "size": [
+                    1.4,
+                    2,
+                    1.5
+                  ],
+                  "color": "#8bbce2"
+                },
+                {
+                  "id": "landmark-town-window4",
+                  "shape": "box",
+                  "position": [
+                    2,
+                    1.3,
+                    1.77
+                  ],
+                  "size": [
+                    0.7,
+                    0.6,
+                    0.05
+                  ],
+                  "color": "#e8f7ff"
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -5
+              ],
+              "scale": 0.9
+            },
+            {
+              "id": "altar-8",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-8",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-8-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ]
+            },
+            {
+              "id": "halo-8",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.5,
+                    2.5,
+                    2.5
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "god-sign-8",
+              "shape": "sign",
+              "text": "PRAY CAREFULLY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-8",
+          "prayer-coin-8",
+          "halo-8",
+          "god-sign-8"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 28.8,
+      "duration": 3.2,
+      "narration": "For one breath the rule breaks, then something older steps through the opening.",
+      "narration_words": [
+        137,
+        150
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "point"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "lowAngle",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-desk",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-desk-top",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ],
+                  "size": [
+                    4,
+                    0.25,
+                    1.7
+                  ],
+                  "color": "#be8756"
+                },
+                {
+                  "id": "landmark-desk-leg-1.7",
+                  "shape": "box",
+                  "position": [
+                    -1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                },
+                {
+                  "id": "landmark-desk-leg1.7",
+                  "shape": "box",
+                  "position": [
+                    1.7,
+                    1.1,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    2.2,
+                    1.5
+                  ],
+                  "color": "#795639"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -2.5
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "landmark-shelf",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-shelf-plank0.7",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    0.7,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank2",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-plank3.3",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    3.3,
+                    0
+                  ],
+                  "size": [
+                    4.5,
+                    0.15,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post-2.2",
+                  "shape": "box",
+                  "position": [
+                    -2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                },
+                {
+                  "id": "landmark-shelf-post2.2",
+                  "shape": "box",
+                  "position": [
+                    2.2,
+                    1.7,
+                    0
+                  ],
+                  "size": [
+                    0.15,
+                    3.5,
+                    1
+                  ],
+                  "color": "#ab7644"
+                }
+              ],
+              "position": [
+                3,
+                0,
+                -3
+              ],
+              "scale": 0.7
+            },
+            {
+              "id": "altar-9",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-9",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-9-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ]
+            },
+            {
+              "id": "halo-9",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe"
+            },
+            {
+              "id": "god-sign-9",
+              "shape": "sign",
+              "text": "ALTAR OF LITERAL ANSWERS",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-9",
+          "prayer-coin-9",
+          "halo-9",
+          "god-sign-9"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 32.0,
+      "duration": 3.2,
+      "narration": "Mara pulls Ivo away before the new threat can finish the sentence written across the street.",
+      "narration_words": [
+        150,
+        166
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "panic"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-door",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-door-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-door-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-door-leaf",
+                      "shape": "box",
+                      "position": [
+                        1.75,
+                        2.9,
+                        0
+                      ],
+                      "size": [
+                        3.3,
+                        5.6,
+                        0.2
+                      ],
+                      "color": "#b07549"
+                    },
+                    {
+                      "id": "landmark-door-handle",
+                      "shape": "box",
+                      "position": [
+                        3.0,
+                        2.61,
+                        0.2
+                      ],
+                      "size": [
+                        0.16,
+                        0.6,
+                        0.25
+                      ],
+                      "color": "#ffd665"
+                    },
+                    {
+                      "id": "landmark-door-eye1.2249999999999999",
+                      "shape": "box",
+                      "position": [
+                        1.2249999999999999,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    },
+                    {
+                      "id": "landmark-door-eye2.275",
+                      "shape": "box",
+                      "position": [
+                        2.275,
+                        4.06,
+                        0.15
+                      ],
+                      "size": [
+                        0.17,
+                        0.28,
+                        0.08
+                      ],
+                      "color": "#182c43"
+                    }
+                  ],
+                  "position": [
+                    -1.75,
+                    0,
+                    0.1
+                  ]
+                }
+              ],
+              "position": [
+                2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "landmark-frame",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-frame-jamb-1.75",
+                  "shape": "box",
+                  "position": [
+                    -1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-jamb1.75",
+                  "shape": "box",
+                  "position": [
+                    1.75,
+                    2.9,
+                    0
+                  ],
+                  "size": [
+                    0.22,
+                    5.8,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                },
+                {
+                  "id": "landmark-frame-lintel",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.8,
+                    0
+                  ],
+                  "size": [
+                    3.8,
+                    0.22,
+                    0.35
+                  ],
+                  "color": "#eee1c4"
+                }
+              ],
+              "position": [
+                -2.5,
+                0,
+                -3
+              ],
+              "scale": 0.75
+            },
+            {
+              "id": "altar-10",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-10",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-10-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ],
+              "tracks": [
+                {
+                  "channel": "position",
+                  "from": [
+                    0,
+                    1.5,
+                    0.8
+                  ],
+                  "to": [
+                    2.2,
+                    2.4,
+                    -1.0
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ]
+            },
+            {
+              "id": "halo-10",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe"
+            },
+            {
+              "id": "god-sign-10",
+              "shape": "sign",
+              "text": "PRAY CAREFULLY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-10",
+          "prayer-coin-10",
+          "halo-10",
+          "god-sign-10"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    },
+    {
+      "start": 35.2,
+      "duration": 3.2,
+      "narration": "The town survives, but its final sign names the next victim and points back to the opening rule.",
+      "narration_words": [
+        166,
+        184
+      ],
+      "shot_intent": "One physical gods action changes the named prop and causes the narrated consequence.",
+      "actors": [
+        {
+          "id": "Ivo",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "spin"
+        },
+        {
+          "id": "Mara",
+          "role": "citizen",
+          "color": "#2563eb",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            2.4,
+            0,
+            0.8
+          ],
+          "rotation": 0,
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sunEnergy": 2.7,
+      "fillEnergy": 0.9,
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "ground",
+              "shape": "box",
+              "position": [
+                0,
+                -0.17,
+                0
+              ],
+              "size": [
+                36,
+                0.3,
+                32
+              ],
+              "color": "#b9c9d8"
+            },
+            {
+              "id": "rear-left",
+              "shape": "box",
+              "position": [
+                -7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#8db5c5"
+            },
+            {
+              "id": "rear-right",
+              "shape": "box",
+              "position": [
+                7,
+                3.5,
+                -6
+              ],
+              "size": [
+                5,
+                7,
+                1.2
+              ],
+              "color": "#e8ba8c"
+            },
+            {
+              "id": "landmark-gate",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-gate-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "size": [
+                    0.3,
+                    3,
+                    0.3
+                  ],
+                  "color": "#e4cf9a"
+                },
+                {
+                  "id": "landmark-gate-hinge",
+                  "shape": "group",
+                  "children": [
+                    {
+                      "id": "landmark-gate-bar",
+                      "shape": "box",
+                      "position": [
+                        1.5,
+                        0,
+                        0
+                      ],
+                      "size": [
+                        3,
+                        0.22,
+                        0.3
+                      ],
+                      "color": "#f0b24e"
+                    }
+                  ],
+                  "position": [
+                    0,
+                    2.2,
+                    0
+                  ]
+                }
+              ],
+              "position": [
+                0,
+                0,
+                -3
+              ],
+              "scale": 0.8
+            },
+            {
+              "id": "landmark-signal",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "landmark-signal-post",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    2.5,
+                    0
+                  ],
+                  "size": [
+                    0.18,
+                    5,
+                    0.18
+                  ],
+                  "color": "#516a7c"
+                },
+                {
+                  "id": "landmark-signal-head",
+                  "shape": "box",
+                  "position": [
+                    0,
+                    5.3,
+                    0
+                  ],
+                  "size": [
+                    1,
+                    2.7,
+                    0.6
+                  ],
+                  "color": "#24394e"
+                },
+                {
+                  "id": "landmark-signal-lamp0",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    6.1,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ef4444"
+                },
+                {
+                  "id": "landmark-signal-lamp1",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    5.3,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                },
+                {
+                  "id": "landmark-signal-lamp2",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.1,
+                    0.6
+                  ],
+                  "position": [
+                    0,
+                    4.5,
+                    0.36
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#3a4a54"
+                }
+              ],
+              "position": [
+                -3,
+                0,
+                -3
+              ],
+              "scale": 0.65
+            },
+            {
+              "id": "altar-11",
+              "shape": "box",
+              "position": [
+                0,
+                0.3,
+                -1.5
+              ],
+              "size": [
+                4,
+                0.5,
+                2.5
+              ],
+              "color": "#6d28d9"
+            },
+            {
+              "id": "prayer-coin-11",
+              "shape": "group",
+              "children": [
+                {
+                  "id": "prayer-coin-11-disc",
+                  "shape": "cylinder",
+                  "size": [
+                    0.6,
+                    0.12,
+                    0.6
+                  ],
+                  "rotation": [
+                    1.5708,
+                    0,
+                    0
+                  ],
+                  "color": "#ffd54c"
+                }
+              ],
+              "position": [
+                0,
+                1.5,
+                0.8
+              ]
+            },
+            {
+              "id": "halo-11",
+              "shape": "box",
+              "position": [
+                0,
+                4.0,
+                -1.5
+              ],
+              "size": [
+                3.4,
+                0.18,
+                0.18
+              ],
+              "color": "#f5d0fe",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    2.5,
+                    2.5,
+                    2.5
+                  ],
+                  "start": 0.15,
+                  "end": 0.8
+                }
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "god-sign-11",
+              "shape": "sign",
+              "text": "PRAY CAREFULLY",
+              "subtext": "",
+              "position": [
+                0,
+                6.5,
+                -3
+              ],
+              "size": [
+                5,
+                1.2,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "altar-11",
+          "prayer-coin-11",
+          "halo-11",
+          "god-sign-11"
+        ],
+        "expected": "The named gods prop visibly changes during this beat."
+      }
+    }
+  ]
+}

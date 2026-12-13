@@ -1,0 +1,11 @@
+{
+  "hook": "THE SHADOWS CLOCK IN",
+  "voice": "en-US-GuyNeural",
+  "rate": "+15%",
+  "part": null,
+  "question": "",
+  "day_index": 1,
+  "slot": "00:30",
+  "timezone": "Asia/Manila"
+}
+

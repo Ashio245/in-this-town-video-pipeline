@@ -1,0 +1,1699 @@
+{
+  "title": "The Name That Stole a Memory | Part 2",
+  "duration": 44.0,
+  "background": "#79d8ef",
+  "storyboard_version": 2,
+  "requires_story_review": true,
+  "script_sha256": "5815f9a39ebf2a7ad3bf8114f3393ffc8e3feee77d06e6f90738518302e8c74e",
+  "scenes": [
+    {
+      "start": 0,
+      "duration": 4,
+      "narration": "In this town, names can be returned only by paying with a memory, and Ram is trapped inside Zara's.",
+      "narration_words": [
+        0,
+        19
+      ],
+      "shot_intent": "Zara pulls the identity sign and Ram visibly becomes trapped inside its memory frame.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_sit"
+        },
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "angry",
+          "position": [
+            1.5,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    1.05,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "pop",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "memory-frame-1",
+              "shape": "sign",
+              "text": "ZARA / RAM",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                3,
+                1,
+                0.1
+              ],
+              "color": "#c084fc",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    0,
+                    2,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    1.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sign-post-1",
+              "shape": "box",
+              "position": [
+                0,
+                0.7,
+                0
+              ],
+              "size": [
+                0.2,
+                1.4,
+                0.2
+              ],
+              "color": "#7c2d12"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "memory-frame-1",
+          "sign-post-1"
+        ],
+        "expected": "The sign lowers around Ram, visually trapping him in the identity frame."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 4,
+      "duration": 4,
+      "narration": "Zara pulls the cursed sign from the pavement, making every window show Ram's forgotten childhood.",
+      "narration_words": [
+        19,
+        34
+      ],
+      "shot_intent": "Zara pulls the sign upward; three window panels turn into childhood pictures.",
+      "actors": [
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "angry",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.25,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "medium_follow",
+      "environment": "story",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "cursed-sign-2",
+              "shape": "sign",
+              "text": "RAM",
+              "position": [
+                0,
+                0.5,
+                0
+              ],
+              "size": [
+                1.8,
+                0.8,
+                0.1
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.15,
+                  "end": 0.65,
+                  "from": [
+                    0,
+                    0.5,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    2,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "childhood-windows-2",
+              "shape": "box",
+              "position": [
+                -2,
+                1.8,
+                0
+              ],
+              "size": [
+                4,
+                2,
+                0.1
+              ],
+              "color": "#fbbf24",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.4,
+                  "end": 0.9,
+                  "from": [
+                    0.2,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "cursed-sign-2",
+          "childhood-windows-2"
+        ],
+        "expected": "Pulling the sign expands the childhood image windows."
+      },
+      "cameraPosition": [
+        -0.35,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        -1.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 8,
+      "duration": 4,
+      "narration": "The fountain pours those pictures into the street, and strangers chase them like loose papers.",
+      "narration_words": [
+        34,
+        49
+      ],
+      "shot_intent": "Picture cards travel from the fountain into the street while a stranger follows their path.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.55,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.5,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.5,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "panicked",
+          "position": [
+            1,
+            0,
+            0.8
+          ],
+          "animation": "run"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "picture-stream-3",
+              "shape": "box",
+              "position": [
+                0,
+                1.5,
+                0
+              ],
+              "size": [
+                0.6,
+                0.6,
+                0.1
+              ],
+              "color": "#fde68a",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.2,
+                  "end": 0.85,
+                  "from": [
+                    0,
+                    1.5,
+                    0
+                  ],
+                  "to": [
+                    2,
+                    0.2,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fountain-3",
+              "shape": "cylinder",
+              "position": [
+                -1,
+                0.8,
+                0
+              ],
+              "size": [
+                1.6,
+                1.6,
+                1.6
+              ],
+              "color": "#62c8e8"
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "picture-stream-3",
+          "fountain-3"
+        ],
+        "expected": "Pictures visibly stream out of the fountain toward the chasing actors."
+      },
+      "cameraPosition": [
+        -0.175,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        -0.5,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 12,
+      "duration": 4,
+      "narration": "Ram touches one picture, and the memory jumps back into him.",
+      "narration_words": [
+        49,
+        60
+      ],
+      "shot_intent": "Ram contacts a picture card; it travels into his chest and the card disappears.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    1.0,
+                    1.5,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    1.0,
+                    1.5,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sfx": "ding",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "memory-card-4",
+              "shape": "sign",
+              "text": "RAM",
+              "position": [
+                1,
+                1.5,
+                0
+              ],
+              "size": [
+                1,
+                0.6,
+                0.1
+              ],
+              "color": "#fbbf24",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    1,
+                    1.5,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    1.3,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "memory-glow-4",
+              "shape": "cylinder",
+              "position": [
+                0,
+                1.2,
+                0
+              ],
+              "size": [
+                0.4,
+                0.6,
+                0.4
+              ],
+              "color": "#fff7ed",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.55,
+                  "end": 0.95,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.05,
+                    0.05,
+                    0.05
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "memory-card-4",
+          "memory-glow-4"
+        ],
+        "expected": "The card reaches Ram and its visible glow collapses into him."
+      },
+      "cameraPosition": [
+        0.175,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.5,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 16,
+      "duration": 4,
+      "narration": "But Zara forgets the rule completely and starts reading the sign aloud.",
+      "narration_words": [
+        60,
+        72
+      ],
+      "shot_intent": "Zara lifts and reads the sign; a blank memory token drops from her head.",
+      "actors": [
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "shocked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_inspect",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.5,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.5,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "reading-sign-5",
+              "shape": "sign",
+              "text": "SAY IT",
+              "position": [
+                0,
+                1.5,
+                0
+              ],
+              "size": [
+                1.6,
+                0.7,
+                0.1
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0.5,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "blank-token-5",
+              "shape": "box",
+              "position": [
+                1,
+                2.4,
+                0
+              ],
+              "size": [
+                0.4,
+                0.4,
+                0.2
+              ],
+              "color": "#d1d5db",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.5,
+                  "end": 0.95,
+                  "from": [
+                    1,
+                    2.4,
+                    0
+                  ],
+                  "to": [
+                    1,
+                    0.2,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "reading-sign-5",
+          "blank-token-5"
+        ],
+        "expected": "Reading the sign drops a blank token as Zara loses the rule."
+      },
+      "cameraPosition": [
+        0.175,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.5,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 20,
+      "duration": 4,
+      "narration": "The letters split, and each shop returns one stolen memory to its owner.",
+      "narration_words": [
+        72,
+        85
+      ],
+      "shot_intent": "The sign letters separate and three shop memory blocks move back to waiting owners.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "happy",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.55,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "shocked",
+          "position": [
+            1,
+            0,
+            0.8
+          ],
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "ding",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "split-letters-6",
+              "shape": "sign",
+              "text": "Z A R A",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                2.4,
+                0.7,
+                0.1
+              ],
+              "color": "#fde047",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    1.5,
+                    1,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "returned-memory-6",
+              "shape": "box",
+              "position": [
+                0,
+                1,
+                0
+              ],
+              "size": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "color": "#a7f3d0",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.35,
+                  "end": 0.9,
+                  "from": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "to": [
+                    -2,
+                    0.4,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "split-letters-6",
+          "returned-memory-6"
+        ],
+        "expected": "Separated letters send a memory block back toward a shop owner."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 24,
+      "duration": 4,
+      "narration": "Ram tears the final letter free, but it lands on Zara's chest.",
+      "narration_words": [
+        85,
+        97
+      ],
+      "shot_intent": "Ram pulls the final letter from the sign; it arcs and sticks to Zara's chest.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "angry",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.55,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    -0.5,
+                    1.6,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    -0.5,
+                    1.6,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "shocked",
+          "position": [
+            1,
+            0,
+            0.8
+          ],
+          "animation": "idle"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "whoosh",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "final-letter-7",
+              "shape": "box",
+              "position": [
+                -0.5,
+                1.6,
+                0
+              ],
+              "size": [
+                0.4,
+                0.6,
+                0.1
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.2,
+                  "end": 0.75,
+                  "from": [
+                    -0.5,
+                    1.6,
+                    0
+                  ],
+                  "to": [
+                    1,
+                    1,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "zara-chest-mark-7",
+              "shape": "sign",
+              "text": "R",
+              "position": [
+                1,
+                1,
+                0.5
+              ],
+              "size": [
+                0.4,
+                0.4,
+                0.1
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.6,
+                  "end": 0.95,
+                  "from": [
+                    0.1,
+                    0.1,
+                    0.1
+                  ],
+                  "to": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "final-letter-7",
+          "zara-chest-mark-7"
+        ],
+        "expected": "The final letter leaves Ram's hand and lands on Zara's chest."
+      },
+      "cameraPosition": [
+        0.087,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.25,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 28,
+      "duration": 4,
+      "narration": "The town cheers until Ram sees the glowing sign show his name below Zara's.",
+      "narration_words": [
+        97,
+        111
+      ],
+      "shot_intent": "A town sign expands with cheering lights, then reveals RAM beneath ZARA.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "shocked",
+          "position": [
+            -1,
+            0,
+            0.8
+          ],
+          "animation": "story_point",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    -0.55,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "happy",
+          "position": [
+            1,
+            0,
+            0.8
+          ],
+          "animation": "idle"
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "ding",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "cheer-sign-8",
+              "shape": "sign",
+              "text": "ZARA",
+              "subtext": "RAM",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                2.4,
+                1.1,
+                0.1
+              ],
+              "color": "#fde68a",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.15,
+                  "end": 0.6,
+                  "from": [
+                    0.5,
+                    0.5,
+                    0.5
+                  ],
+                  "to": [
+                    1.2,
+                    1.2,
+                    1.2
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "under-name-8",
+              "shape": "box",
+              "position": [
+                0,
+                1.6,
+                0
+              ],
+              "size": [
+                1.2,
+                0.15,
+                0.1
+              ],
+              "color": "#c084fc",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.45,
+                  "end": 0.8,
+                  "from": [
+                    0,
+                    1.6,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    1.2,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "cheer-sign-8",
+          "under-name-8"
+        ],
+        "expected": "The town sign reveals Ram beneath Zara after the cheer expands."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 32,
+      "duration": 4,
+      "narration": "He realizes the rule never charged for names, only for who gets remembered.",
+      "narration_words": [
+        111,
+        124
+      ],
+      "shot_intent": "Ram flips the rule plaque from NAME to REMEMBERED, exposing the true charge.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "neutral",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_inspect",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    1.8,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    1.8,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "closeup_face",
+      "environment": "story",
+      "sfx": "none",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "rule-plaque-9",
+              "shape": "sign",
+              "text": "NAME",
+              "subtext": "REMEMBERED",
+              "position": [
+                0,
+                1.8,
+                0
+              ],
+              "size": [
+                2.8,
+                1,
+                0.1
+              ],
+              "color": "#fef08a",
+              "tracks": [
+                {
+                  "channel": "rotation",
+                  "start": 0.2,
+                  "end": 0.7,
+                  "from": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    0,
+                    3.14
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "charge-mark-9",
+              "shape": "box",
+              "position": [
+                0,
+                0.7,
+                0
+              ],
+              "size": [
+                0.5,
+                0.5,
+                0.2
+              ],
+              "color": "#ef4444",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.45,
+                  "end": 0.9,
+                  "from": [
+                    0.1,
+                    0.1,
+                    0.1
+                  ],
+                  "to": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "rule-plaque-9",
+          "charge-mark-9"
+        ],
+        "expected": "The flipped plaque exposes remembered as the actual charge."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 36,
+      "duration": 4,
+      "narration": "So if Zara keeps the sign, the whole town will remember her instead of itself.",
+      "narration_words": [
+        124,
+        139
+      ],
+      "shot_intent": "Zara lifts the sign; the town memory board fills with her name while town icons fade.",
+      "actors": [
+        {
+          "id": "Zara",
+          "role": "citizen",
+          "color": "#a855f7",
+          "pants": "#334155",
+          "skin": "#d99b72",
+          "hair": "#3f2a56",
+          "hairStyle": "long",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            0.8
+          ],
+          "animation": "story_reach",
+          "hand_targets": {
+            "right": {
+              "keys": [
+                [
+                  0.05,
+                  [
+                    0.45,
+                    2.15,
+                    0
+                  ]
+                ],
+                [
+                  0.62,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ],
+                [
+                  1.0,
+                  [
+                    0.0,
+                    2.0,
+                    0
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "camera": "wide_town",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "town-memory-board-10",
+              "shape": "sign",
+              "text": "ZARA",
+              "position": [
+                0,
+                2,
+                0
+              ],
+              "size": [
+                3,
+                1,
+                0.1
+              ],
+              "color": "#c084fc",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.2,
+                  "end": 0.8,
+                  "from": [
+                    0.4,
+                    0.4,
+                    0.4
+                  ],
+                  "to": [
+                    1.4,
+                    1.4,
+                    1.4
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "town-icons-10",
+              "shape": "box",
+              "position": [
+                0,
+                0.8,
+                0
+              ],
+              "size": [
+                2,
+                0.3,
+                0.3
+              ],
+              "color": "#94a3b8",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.35,
+                  "end": 0.9,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    0.1,
+                    0.1,
+                    0.1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "town-memory-board-10",
+          "town-icons-10"
+        ],
+        "expected": "Zara's board expands as the town icons fade away."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    },
+    {
+      "start": 40,
+      "duration": 4,
+      "narration": "And when the fountain speaks again, it starts with Ram's name.",
+      "narration_words": [
+        139,
+        150
+      ],
+      "shot_intent": "The fountain activates and ejects a glowing RAM name card toward the camera.",
+      "actors": [
+        {
+          "id": "Ram",
+          "role": "citizen",
+          "color": "#f97316",
+          "pants": "#1e293b",
+          "skin": "#f3bd83",
+          "hair": "#292524",
+          "hairStyle": "short",
+          "face": "panicked",
+          "position": [
+            0,
+            0,
+            1
+          ],
+          "animation": "fall"
+        }
+      ],
+      "camera": "dramatic_zoom",
+      "environment": "story",
+      "sfx": "boom",
+      "props": [
+        {
+          "type": "story_stage",
+          "nodes": [
+            {
+              "id": "speaking-fountain-11",
+              "shape": "cylinder",
+              "position": [
+                0,
+                0.8,
+                0
+              ],
+              "size": [
+                1.8,
+                1.6,
+                1.8
+              ],
+              "color": "#62c8e8",
+              "tracks": [
+                {
+                  "channel": "scale",
+                  "start": 0.2,
+                  "end": 0.55,
+                  "from": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "to": [
+                    1.5,
+                    1.5,
+                    1.5
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ram-card-11",
+              "shape": "sign",
+              "text": "RAM",
+              "position": [
+                0,
+                1.8,
+                0
+              ],
+              "size": [
+                1.4,
+                0.6,
+                0.1
+              ],
+              "color": "#fbbf24",
+              "tracks": [
+                {
+                  "channel": "position",
+                  "start": 0.4,
+                  "end": 0.9,
+                  "from": [
+                    0,
+                    1.8,
+                    0
+                  ],
+                  "to": [
+                    0,
+                    3.2,
+                    1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "story_evidence": {
+        "status": "authored_not_visually_approved",
+        "objects": [
+          "speaking-fountain-11",
+          "ram-card-11"
+        ],
+        "expected": "The fountain grows and ejects Ram's glowing name card for the cliffhanger loop."
+      },
+      "cameraPosition": [
+        0.0,
+        4.7,
+        14.5
+      ],
+      "cameraTarget": [
+        0.0,
+        2.8,
+        0
+      ],
+      "fov": 46
+    }
+  ]
+}
